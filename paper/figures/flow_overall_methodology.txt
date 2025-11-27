@@ -1,0 +1,109 @@
+═══════════════════════════════════════════════════════════════════════════════
+              KDS2CODE METHODOLOGY OVERVIEW: PIPELINE + EXPERIMENTAL DESIGN
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    PART 1: PIPELINE CREATION (Section 4)                    │
+│          Building the Automated Translation System (Phases 1-5)             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+                    ┌───────────────────────────────────┐
+                    │ 16 Expert Templates (KDS 24,     │
+                    │ 14, 41, 17) - Inform Phase 2 & 4 │
+                    └───────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ INPUT: KDS Standard PDF Document                                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PHASE 1: PDF Extraction                                                     │
+│ • 3 Steps: Text extraction → Pattern recognition → Relationship building    │
+│ • Output: Structured JSON with hierarchical relationships                   │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PHASE 2: Computational Rule Filtering                                      │
+│ • 3 Filters: Hierarchical depth → Content length → Quantitative patterns   │
+│ • Output: Computational sections only                                       │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PHASE 3: Atomic Rule Deduplication                                         │
+│ • 4 Steps: Identify duplicates → Remove parents → Remove headers → Validate│
+│ • Output: Atomic, non-overlapping rules                                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PHASE 4: Template-Based Code Generation                                    │
+│ • 5 Steps: Template selection → Prompt construction → LLM inference →      │
+│           Code extraction → Post-generation validation                      │
+│ • Output: Python TOMOK RuleUnit programs (one per rule)                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PHASE 5: Code Integrity Verification (Per-Code Quality Checks)             │
+│ • Methodology 1: 5-Level Progressive Smoke Testing (discovered rules)      │
+│ • Methodology 2: Ground Truth Functional Validation (GT rules)             │
+│ • Output: Validated Python programs                                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+                    ┌───────────────────────────────────┐
+                    │ PIPELINE COMPLETE                 │
+                    │ (Automated Translation System)    │
+                    └───────────────────────────────────┘
+
+═════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                PART 2: EXPERIMENTAL EVALUATION (Section 5-6)                │
+│      Measuring System-Level Performance on Target Dataset (KDS 11 50 15)    │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ EXPERIMENTAL SETUP                                                          │
+│                                                                             │
+│ Dataset: KDS 11 50 15 (Foundation Structures - Design)                     │
+│ • 200-page national standard                                               │
+│ • 11 manually implemented ground-truth (GT) rules by domain experts        │
+│ • GT rules serve as validation benchmarks                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ RESEARCH OBJECTIVES (3 Primary Questions)                                  │
+│                                                                             │
+│ 1. Ground Truth Recovery - Can pipeline identify all 11 GT rules?          │
+│    (Recall verification & quality assessment)                               │
+│                                                                             │
+│ 2. Rule Discovery - Can pipeline find computational rules beyond the 11?   │
+│    (Discovery capability beyond manual implementation)                      │
+│                                                                             │
+│ 3. Discovery Legitimacy - Are discovered rules genuinely computational?    │
+│    (Precision verification of automated filtering)                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ APPLY PIPELINE TO KDS 11 50 15                                             │
+│ Execute Phases 1-6 on target document                                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ AGGREGATE EVALUATION METRICS (System-Level Performance)                    │
+│                                                                             │
+│ • Phase 1-3: Extraction completeness, filter recall, deduplication success │
+│ • Phase 4: Generation success rate, syntax/structural validity             │
+│ • Phase 5: GT validation results, smoke testing pass rates                 │
+│             Quality gaps (structural vs functional correctness)            │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ RESULTS & ANALYSIS (Section 6)                                             │
+│ Report aggregated outcomes per phase, answer research objectives           │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═════════════════════════════════════════════════════════════════════════════
+
+KEY DISTINCTION:
+• PART 1 (Pipeline): Creates the automated system with per-code quality checks
+• PART 2 (Experimental): Applies pipeline to specific dataset, measures aggregate
+                        system-level performance across all generated code

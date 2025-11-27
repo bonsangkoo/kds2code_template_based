@@ -1,0 +1,100 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We presented KDS2Code, an automated pipeline for translating Korean building codes from PDF documents to validated executable Python code. Our template-based approach achieves 96\% code generation success and 92.1\% functional correctness, demonstrating that a small set of carefully designed templates (16 patterns) can effectively constrain LLM generation across diverse computational rules (75 specifications).
+
+\subsection{Main Contributions}
+
+\begin{enumerate}
+    \item \textbf{End-to-end automation:} A 4-phase pipeline from PDF extraction to validated code, eliminating 92\% of manual implementation effort
+
+    \item \textbf{Template efficiency:} Demonstration that 16 manually crafted templates can guide generation across 75 diverse rules with 96\% success, suggesting template design is more critical than training data scale for domain-specific tasks
+
+    \item \textbf{5-level validation framework:} A novel methodology distinguishing structural validity (100\%) from functional correctness (92.1\%), revealing the 7.9\% semantic understanding gap as the primary frontier in LLM code generation
+
+    \item \textbf{Validation methodology insights:} Discovery that 70\% of initial failures stemmed from test infrastructure limitations rather than code defects, highlighting the critical importance of type-aware validation in assessing generated code quality
+\end{enumerate}
+
+\subsection{Key Insights}
+
+Our work reveals several important findings for code generation research:
+
+\textbf{Constraints over scale:} For domain-specific code generation, carefully designed structural constraints (templates) may be more effective than larger models or datasets alone.
+
+\textbf{Structural vs semantic gap:} While templates can enforce perfect architectural consistency (100\%), semantic correctness remains challenging (92.1\%), pointing to fundamental LLM limitations in understanding computational specifications.
+
+\textbf{Validation quality matters:} Test methodology significantly impacts measured code quality. Type-aware test generation revealed 19\% higher correctness without any code changes, demonstrating that validation infrastructure deserves equal research attention to generation techniques.
+
+\textbf{Practical deployability:} 92.1\% automated correctness enables practical deployment with limited human oversight for edge cases, representing genuine augmentation of engineering workflows.
+
+\subsection{Future Work}
+
+Several directions could extend this work:
+
+\subsubsection{Broader Evaluation}
+\begin{itemize}
+    \item Expand to other KDS series (structural, seismic, geotechnical)
+    \item Evaluate on international building codes (IBC, Eurocode, AS)
+    \item Test with different LLMs (Codex, Claude, PaLM) to assess model dependency
+\end{itemize}
+
+\subsubsection{Improved Semantic Understanding}
+\begin{itemize}
+    \item Investigate formal specification languages as LLM inputs
+    \item Explore multi-step verification with symbolic execution
+    \item Develop hybrid neural-symbolic approaches for complex calculations
+\end{itemize}
+
+\subsubsection{Enhanced Template Library}
+\begin{itemize}
+    \item Automatically discover new patterns from successful generations
+    \item Create hierarchical templates for complex multi-step computations
+    \item Develop domain-agnostic template design principles
+\end{itemize}
+
+\subsubsection{Advanced Validation}
+\begin{itemize}
+    \item Implement property-based testing with domain constraints
+    \item Develop fuzzing frameworks for building code implementations
+    \item Create differential testing against reference implementations
+\end{itemize}
+
+\subsubsection{Closing the 7.9\% Gap}
+\begin{itemize}
+    \item Add class attribute examples to templates (expect +1.6\%)
+    \item Implement static analysis for placeholder detection (expect +1.6\%)
+    \item Investigate iterative refinement for logic errors (target +3-5\%)
+\end{itemize}
+
+Achieving 95-97\% correctness would make the system suitable for deployment with minimal human review.
+
+\subsection{Broader Impact}
+
+Beyond building codes, our template-based approach has potential applications in:
+\begin{itemize}
+    \item \textbf{Regulatory compliance:} Automated implementation of financial, medical, or environmental regulations
+    \item \textbf{Standards translation:} Converting engineering standards to executable validation systems
+    \item \textbf{Legacy code modernization:} Using specifications as intermediate representations for code migration
+    \item \textbf{Domain-specific languages:} Generating implementations from DSL specifications
+\end{itemize}
+
+The core insight - that small template sets can effectively constrain LLM generation for structured tasks - generalizes beyond building codes to any domain with well-defined computational patterns.
+
+\subsection{Final Remarks}
+
+KDS2Code demonstrates that practical, deployable code generation systems can be built by combining LLM capabilities with domain-specific constraints. Rather than pursuing fully automatic generation, we advocate for \textbf{augmented engineering} where:
+\begin{itemize}
+    \item LLMs handle routine implementations (92\% of cases)
+    \item Templates ensure architectural consistency (100\% of cases)
+    \item Humans provide oversight for complex edge cases (8\% of cases)
+\end{itemize}
+
+This balanced approach achieves high automation rates while maintaining quality guarantees, offering a practical path toward AI-assisted software engineering in specialized domains.
+
+\section*{Acknowledgments}
+
+[Add acknowledgments for funding sources, collaborators, or computational resources]
+
+\section*{Data Availability}
+
+Code, data, and templates are available at: [Add repository URL upon publication]

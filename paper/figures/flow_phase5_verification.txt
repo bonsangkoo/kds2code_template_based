@@ -1,0 +1,43 @@
+═══════════════════════════════════════════════════════════════════
+            PHASE 5: CODE INTEGRITY VERIFICATION
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│ INPUT: Generated Python programs from Phase 4                  │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+               ┌──────────┴──────────┐
+               ↓                     ↓
+┌──────────────────────────┐  ┌─────────────────────────────────┐
+│ METHODOLOGY 1:           │  │ METHODOLOGY 2:                  │
+│ 5-Level Progressive      │  │ Ground Truth Functional         │
+│ Smoke Testing            │  │ Validation                      │
+│                          │  │                                 │
+│ For discovered rules     │  │ For GT rules with manual        │
+│ (no manual reference)    │  │ reference implementations       │
+└──────────────────────────┘  └─────────────────────────────────┘
+        ↓                                  ↓
+┌──────────────────────────┐  ┌─────────────────────────────────┐
+│ Level 1: Syntax          │  │ Test Case Execution             │
+│ AST parsing              │  │                                 │
+│                          │  │ For each GT rule:               │
+│ Level 2: Structure       │  │ • Execute manual implementation │
+│ TOMOK components         │  │ • Execute generated code        │
+│                          │  │ • Compare outputs               │
+│ Level 3: Import          │  │                                 │
+│ Dynamic module loading   │  │ Metrics:                        │
+│                          │  │ • Exact match %                 │
+│ Level 4: Instantiation   │  │ • Numerical accuracy            │
+│ RuleUnit class creation  │  │   (< 0.1% deviation)            │
+│                          │  │                                 │
+│ Level 5: Execution       │  │                                 │
+│ Type-aware dummy inputs  │  │                                 │
+└──────────────────────────┘  └─────────────────────────────────┘
+        ↓                                  ↓
+        └──────────────┬───────────────────┘
+                       ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ OUTPUT: Validated Python Programs                              │
+│ • Structurally consistent (100% if templates work)             │
+│ • Functionally correct (measured by each methodology)          │
+└─────────────────────────────────────────────────────────────────┘

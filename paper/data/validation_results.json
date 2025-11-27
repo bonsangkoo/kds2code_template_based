@@ -1,0 +1,48 @@
+{
+  "gt_validation": {
+    "sample_size": 11,
+    "pass_rate": 0.727,
+    "passing": 8,
+    "failing": 3,
+    "interpretation_differences": 3,
+    "description": "Ground truth functional validation against manual implementations"
+  },
+  "smoke_tests": {
+    "sample_size": 25,
+    "pass_rate": 0.96,
+    "passing": 24,
+    "failing": 1,
+    "level_breakdown": {
+      "level_1_syntax": 1.0,
+      "level_2_structure": 1.0,
+      "level_3_import": 1.0,
+      "level_4_instantiation": 1.0,
+      "level_5_execution": 0.96
+    },
+    "level_counts": {
+      "level_1_syntax_pass": 25,
+      "level_2_structure_pass": 25,
+      "level_3_import_pass": 25,
+      "level_4_instantiation_pass": 25,
+      "level_5_execution_pass": 24
+    },
+    "description": "5-level progressive smoke testing for discovered rules"
+  },
+  "error_distribution": {
+    "gt_interpretation_differences": 3,
+    "discovered_validator_false_negatives": 1,
+    "total_validated": 32,
+    "total_rules": 36,
+    "description": "Breakdown of validation outcomes"
+  },
+  "quality_gap": {
+    "structural_validity": 1.0,
+    "functional_correctness": 0.889,
+    "quality_gap": 0.111,
+    "gap_attribution": {
+      "specification_ambiguity": 0.083,
+      "testing_infrastructure": 0.028,
+      "true_generation_failures": 0.0
+    }
+  }
+}

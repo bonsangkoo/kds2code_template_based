@@ -1,0 +1,33 @@
+{
+  "total_composites": 3,
+  "passed": 3,
+  "results": [
+    {
+      "file": "composite_4_1_1_2_3.py",
+      "syntax_valid": true,
+      "has_import": true,
+      "has_class": true,
+      "has_decorator": true,
+      "has_rule_method": true,
+      "all_passed": true
+    },
+    {
+      "file": "composite_4_1_1_8.py",
+      "syntax_valid": true,
+      "has_import": true,
+      "has_class": true,
+      "has_decorator": true,
+      "has_rule_method": true,
+      "all_passed": true
+    },
+    {
+      "file": "composite_4_2_3_2.py",
+      "syntax_valid": true,
+      "has_import": true,
+      "has_class": true,
+      "has_decorator": true,
+      "has_rule_method": true,
+      "all_passed": true
+    }
+  ]
+}

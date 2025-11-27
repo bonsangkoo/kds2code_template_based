@@ -1,0 +1,227 @@
+🧪 Initialized SmokeTestRunner
+   Generated code dir: /Users/bonsangkoo/My projects 2025/kds2code/template_based_v2/phase_3_generation/results/phase_3_generated_code
+   Excluding 11 GT rules
+
+================================================================================
+PHASE 4: SMOKE TESTS ON DISCOVERED RULES
+================================================================================
+
+📋 Found 76 total generated files
+   11 GT files (excluded)
+   65 non-GT files to smoke test
+
+[1/65] Testing generated_KDS_4_1_1_2__1__1.py...
+   ✅ Level 5/5 passed
+
+[2/65] Testing generated_KDS_4_1_1_2__1__2_다.py...
+   ⚠️ Level 4/5 passed
+
+[3/65] Testing generated_KDS_4_1_1_2__1__3.py...
+   ⚠️ Level 4/5 passed
+
+[4/65] Testing generated_KDS_4_1_1_2__1__3_다.py...
+   ✅ Level 5/5 passed
+
+[5/65] Testing generated_KDS_4_1_1_2__2__1.py...
+   ✅ Level 5/5 passed
+
+[6/65] Testing generated_KDS_4_1_1_2__2__1_다.py...
+   ✅ Level 5/5 passed
+
+[7/65] Testing generated_KDS_4_1_1_2__2__2.py...
+   ✅ Level 5/5 passed
+
+[8/65] Testing generated_KDS_4_1_1_2__2__2_다.py...
+   ⚠️ Level 4/5 passed
+
+[9/65] Testing generated_KDS_4_1_1_2__2__3.py...
+   ⚠️ Level 4/5 passed
+
+[10/65] Testing generated_KDS_4_1_1_2__2__3_다.py...
+   ✅ Level 5/5 passed
+
+[11/65] Testing generated_KDS_4_1_1_2__3__1.py...
+   ✅ Level 5/5 passed
+
+[12/65] Testing generated_KDS_4_1_1_2__3__1_다.py...
+   ✅ Level 5/5 passed
+
+[13/65] Testing generated_KDS_4_1_1_2__3__2.py...
+   ✅ Level 5/5 passed
+
+[14/65] Testing generated_KDS_4_1_1_2__3__2_다.py...
+   ✅ Level 5/5 passed
+
+[15/65] Testing generated_KDS_4_1_1_2__3__3.py...
+   ✅ Level 5/5 passed
+
+[16/65] Testing generated_KDS_4_1_1_2__3__3_다.py...
+   ✅ Level 5/5 passed
+
+[17/65] Testing generated_KDS_4_1_1_2__3__4.py...
+   ✅ Level 5/5 passed
+
+[18/65] Testing generated_KDS_4_1_1_2__3__4_다.py...
+   ✅ Level 5/5 passed
+
+[19/65] Testing generated_KDS_4_1_1_2__4__1.py...
+   ⚠️ Level 4/5 passed
+
+[20/65] Testing generated_KDS_4_1_1_3__1.py...
+   ✅ Level 5/5 passed
+
+[21/65] Testing generated_KDS_4_1_1_3__2.py...
+   ✅ Level 5/5 passed
+
+[22/65] Testing generated_KDS_4_1_1_3__3__1_다.py...
+   ✅ Level 5/5 passed
+
+[23/65] Testing generated_KDS_4_1_1_3__3__2.py...
+   ✅ Level 5/5 passed
+
+[24/65] Testing generated_KDS_4_1_1_3__3__2_다.py...
+   ✅ Level 5/5 passed
+
+[25/65] Testing generated_KDS_4_1_1_3__3__3.py...
+   ✅ Level 5/5 passed
+
+[26/65] Testing generated_KDS_4_1_1_3__3__3_다.py...
+   ✅ Level 5/5 passed
+
+[27/65] Testing generated_KDS_4_1_1_3__5.py...
+   ⚠️ Level 4/5 passed
+
+[28/65] Testing generated_KDS_4_1_1_3__6.py...
+   ✅ Level 5/5 passed
+
+[29/65] Testing generated_KDS_4_1_1_4__1__2_다.py...
+   ⚠️ Level 4/5 passed
+      Execution: 'KDS_4_1_1_4__1__2_다' object has no attribute 'safe_stress_limit'
+
+[30/65] Testing generated_KDS_4_1_1_4__2.py...
+   ⚠️ Level 4/5 passed
+
+[31/65] Testing generated_KDS_4_1_1_4__4.py...
+   ⚠️ Level 4/5 passed
+
+[32/65] Testing generated_KDS_4_1_1_5__2.py...
+   ✅ Level 5/5 passed
+
+[33/65] Testing generated_KDS_4_1_1_5__3.py...
+   ⚠️ Level 4/5 passed
+      Execution: name 'function_of' is not defined
+
+[34/65] Testing generated_KDS_4_1_1_6__1.py...
+   ✅ Level 5/5 passed
+
+[35/65] Testing generated_KDS_4_1_1_7__1__4_다.py...
+   ✅ Level 5/5 passed
+
+[36/65] Testing generated_KDS_4_1_1_7__2.py...
+   ✅ Level 5/5 passed
+
+[37/65] Testing generated_KDS_4_1_1_7__4.py...
+   ✅ Level 5/5 passed
+
+[38/65] Testing generated_KDS_4_1_1_8__2.py...
+   ✅ Level 5/5 passed
+
+[39/65] Testing generated_KDS_4_1_1_9__3.py...
+   ✅ Level 5/5 passed
+
+[40/65] Testing generated_KDS_4_1_2_1__1.py...
+   ✅ Level 5/5 passed
+
+[41/65] Testing generated_KDS_4_1_2_2__1.py...
+   ✅ Level 5/5 passed
+
+[42/65] Testing generated_KDS_4_1_2_4__1.py...
+   ✅ Level 5/5 passed
+
+[43/65] Testing generated_KDS_4_1_2_5__1.py...
+   ✅ Level 5/5 passed
+
+[44/65] Testing generated_KDS_4_1_3_1__1.py...
+   ⚠️ Level 4/5 passed
+
+[45/65] Testing generated_KDS_4_1_3_2__1.py...
+   ✅ Level 5/5 passed
+
+[46/65] Testing generated_KDS_4_1_4_3__1__2_다.py...
+   ✅ Level 5/5 passed
+
+[47/65] Testing generated_KDS_4_1_4_4__1.py...
+   ✅ Level 5/5 passed
+
+[48/65] Testing generated_KDS_4_1_4_4__2.py...
+   ✅ Level 5/5 passed
+
+[49/65] Testing generated_KDS_4_1_4_4__3.py...
+   ✅ Level 5/5 passed
+
+[50/65] Testing generated_KDS_4_1_5_3__2.py...
+   ⚠️ Level 4/5 passed
+
+[51/65] Testing generated_KDS_4_1_5_4__1__3_다.py...
+   ⚠️ Level 4/5 passed
+
+[52/65] Testing generated_KDS_4_1_5_4__2.py...
+   ✅ Level 5/5 passed
+
+[53/65] Testing generated_KDS_4_1_5_5__3.py...
+   ⚠️ Level 4/5 passed
+
+[54/65] Testing generated_KDS_4_1_5_6__1__10_다.py...
+   ⚠️ Level 4/5 passed
+
+[55/65] Testing generated_KDS_4_1_5_6__1_⑩.py...
+   ⚠️ Level 0/5 passed
+      Syntax: invalid syntax (<unknown>, line 1)
+
+[56/65] Testing generated_KDS_4_1_5_6__1_⑩_다.py...
+   ⚠️ Level 0/5 passed
+      Syntax: invalid character '⑩' (U+2469) (<unknown>, line 3)
+
+[57/65] Testing generated_KDS_4_1_5_7__1.py...
+   ✅ Level 5/5 passed
+
+[58/65] Testing generated_KDS_4_2_2_1__1.py...
+   ✅ Level 5/5 passed
+
+[59/65] Testing generated_KDS_4_2_2_2__1.py...
+   ✅ Level 5/5 passed
+
+[60/65] Testing generated_KDS_4_2_2_3__1.py...
+   ✅ Level 5/5 passed
+
+[61/65] Testing generated_KDS_4_2_3_1__2.py...
+   ✅ Level 5/5 passed
+
+[62/65] Testing generated_KDS_4_2_3_2__2.py...
+   ⚠️ Level 4/5 passed
+
+[63/65] Testing generated_KDS_4_2_3_3__1.py...
+   ✅ Level 5/5 passed
+
+[64/65] Testing generated_KDS_4_2_3_4__3.py...
+   ⚠️ Level 4/5 passed
+
+[65/65] Testing generated_KDS_4_2_3_4__4.py...
+   ✅ Level 5/5 passed
+
+================================================================================
+✅ SMOKE TESTS COMPLETE
+================================================================================
+
+📊 Results Summary:
+   Total files tested:       65
+   Level 1 (Syntax):         63/65 (96.9%)
+   Level 2 (Structure):      63/65 (96.9%)
+   Level 3 (Import):         63/65 (96.9%)
+   Level 4 (Instantiation):  63/65 (96.9%)
+   Level 5 (Execution):      46/65 (70.8%)
+   Fully passed (all 5):     46/65 (70.8%)
+
+💾 Results saved to: /Users/bonsangkoo/My projects 2025/kds2code/template_based_v2/phase_4_validation/results/smoke_test_results.json
+
+⚠️  Warning: Only 70.8% pass rate

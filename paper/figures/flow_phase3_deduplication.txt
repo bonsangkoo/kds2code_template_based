@@ -1,0 +1,44 @@
+═══════════════════════════════════════════════════════════════════
+              PHASE 3: ATOMIC RULE DEDUPLICATION
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│ INPUT: Computational sections from Phase 2                     │
+│ (may contain parent-child duplicates)                          │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 1: Identify Duplicate Hierarchies                         │
+│                                                                 │
+│ Detect cases where both parent AND children exist:             │
+│ Example: 4.1.1.2 (parent) + 4.1.1.2 (1) ① (child)              │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 2: Remove Parent Duplicates                               │
+│                                                                 │
+│ If children exist → Remove parent                              │
+│ Keep finest-grained: Paragraphs, Circles, Subclauses           │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 3: Remove Structural Headers                              │
+│                                                                 │
+│ Eliminate non-computational headers:                           │
+│ • Section titles without calculations                          │
+│ • Introductory text                                            │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 4: Validate Atomicity                                     │
+│                                                                 │
+│ Verify each rule is:                                           │
+│ • Self-contained                                               │
+│ • Single computational requirement                             │
+│ • Independently implementable                                  │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ OUTPUT: Atomic Rules                                           │
+│ Fine-grained, non-overlapping computational specifications     │
+└─────────────────────────────────────────────────────────────────┘

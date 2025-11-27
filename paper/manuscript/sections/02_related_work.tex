@@ -1,0 +1,28 @@
+\section{Related Work}
+\label{sec:related}
+
+\subsection{LLM-Based Code Generation}
+
+Recent large language models have achieved remarkable success in code generation tasks. Codex~\cite{chen2021evaluating} demonstrated strong performance on the HumanEval benchmark, while AlphaCode~\cite{li2022competition} achieved competitive results on programming competitions. However, these systems focus on general-purpose programming tasks with well-defined specifications. In contrast, our work addresses domain-specific code generation from natural language regulations, requiring deeper semantic understanding of technical specifications.
+
+Code generation with few-shot learning has been explored in various contexts. GitHub Copilot and ChatGPT have shown that in-context learning can guide code generation, but they struggle with maintaining architectural consistency across generated modules. Our template-based approach explicitly addresses this limitation by providing structured patterns that constrain generation while preserving semantic flexibility.
+
+\subsection{Program Synthesis from Specifications}
+
+Program synthesis from formal specifications has a long history~\cite{gulwani2017program}. However, building codes are written in natural language rather than formal logic, presenting unique challenges in specification extraction and interpretation. Recent work on neural program synthesis~\cite{balog2016deepcoder} has shown promise, but typically requires large datasets of input-output examples. Our approach operates with limited manual examples (16 templates) through systematic template extraction.
+
+\subsection{Compliance Checking and Building Codes}
+
+Automated compliance checking in architecture and construction has been an active research area. BIM-based rule checking systems~\cite{eastman2009automatic} extract geometric constraints from building information models but require manual rule encoding. Solibri Model Checker and similar tools provide rule checking frameworks but lack automated code generation capabilities.
+
+Recent work on natural language processing for building codes~\cite{zhou2021deep} has focused on information extraction and classification. However, these approaches stop at understanding rather than generating executable implementations. Our work bridges this gap by producing validated, executable code from extracted specifications.
+
+\subsection{Test-Driven Code Validation}
+
+Validating generated code presents unique challenges, particularly distinguishing code quality from test quality. Recent work on automated test generation~\cite{tufano2022unit} has shown that generated tests can exhibit systematic biases. Our 5-level smoke test framework addresses this by progressively validating syntax, structure, imports, instantiation, and execution - revealing that test methodology significantly impacts measured code quality.
+
+Type-aware test input generation has been explored in fuzzing~\cite{godefroid2008automated} and property-based testing~\cite{claessen2000quickcheck}. Our work demonstrates that type-aware dummy input generation can reduce false negatives in code validation by 19\%, revealing true code quality obscured by naive testing approaches.
+
+\subsection{Comparison with Our Approach}
+
+Unlike prior work focusing on general-purpose code generation or rule extraction alone, KDS2Code provides an end-to-end pipeline from PDF documents to validated executable code. Our template-based approach balances between fully automated generation (prone to architectural inconsistencies) and fully manual implementation (not scalable). By demonstrating that 16 templates can cover 75 diverse rules with 92.1\% correctness, we show that carefully designed constraints can effectively guide LLM generation in specialized domains.

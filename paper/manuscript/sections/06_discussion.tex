@@ -1,0 +1,154 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Key Findings}
+
+\subsubsection{Template Efficiency}
+
+Our results demonstrate that \textbf{16 manually crafted templates} can effectively guide LLM generation across \textbf{75 diverse building code rules} (96\% success). This suggests that domain-specific code generation benefits more from careful template design than from large training datasets. The average template development time ($\sim$1.5 hours each) is significantly lower than manual implementation of all 75 rules ($\sim$1 hour each = 75 hours total), representing a \textbf{5x efficiency gain}.
+
+\subsubsection{Structural vs Functional Quality Gap}
+
+The 100\% structural validity contrasted with 92.1\% functional correctness reveals an important distinction:
+\begin{itemize}
+    \item \textbf{Structural constraints} (syntax, imports, architecture) can be \textit{perfectly enforced} through templates
+    \item \textbf{Functional correctness} (computational logic) remains an \textit{inherent challenge} for LLMs, representing the true frontier of code generation research
+\end{itemize}
+
+This 7.9\% quality gap appears fundamental rather than addressable through better templates alone. It reflects LLM limitations in deep semantic understanding of mathematical specifications.
+
+\subsubsection{Validation Methodology Impact}
+
+The discovery that 70\% of initial failures stemmed from test methodology rather than code quality has significant implications:
+\begin{enumerate}
+    \item \textbf{False negatives are common:} Naive validation can systematically underestimate code quality
+    \item \textbf{Type awareness matters:} Respecting type annotations in test generation is critical
+    \item \textbf{Validation refinement beats regeneration:} Improving tests (30 min, +19\%) vs regenerating code (hours, uncertain improvement)
+\end{enumerate}
+
+This suggests that validation infrastructure deserves equal attention to generation methodology in code synthesis research.
+
+\subsection{Error Analysis and Mitigation}
+
+\subsubsection{Solvable Errors (60\% of true failures)}
+
+\textbf{Undefined attributes (20\%):} Add class attribute examples to templates
+\begin{itemize}
+    \item Impact: Would fix 1/5 failures (+1.6\% overall)
+    \item Effort: 2-3 hours to update templates
+    \item Recommended: Yes
+\end{itemize}
+
+\textbf{Placeholders (20\%):} Add post-generation static analysis
+\begin{itemize}
+    \item Impact: Would catch 1/5 failures before deployment (+1.6\% overall)
+    \item Effort: 3-4 hours to implement checker
+    \item Recommended: Yes
+\end{itemize}
+
+\textbf{Type mismatches (already solved):} Type-aware test generation
+\begin{itemize}
+    \item Impact: Eliminated 12 false negatives (+19.1\% measured quality)
+    \item Effort: 30 minutes implementation
+    \item Status: Completed
+\end{itemize}
+
+\subsubsection{Hard Errors (40\% of true failures)}
+
+\textbf{Logic errors (40\%):} Incorrect computational implementations
+\begin{itemize}
+    \item Root cause: LLM semantic understanding limitations
+    \item Mitigation: Require manual review for complex multi-step calculations
+    \item Impact: 2/5 failures ($\sim$3\% of total)
+    \item Not easily automated
+\end{itemize}
+
+\subsection{Limitations}
+
+\subsubsection{Domain Specificity}
+
+Our approach is tailored to building code compliance checking with the TOMOK framework. Generalization to other domains would require:
+\begin{itemize}
+    \item Domain-specific template library development
+    \item Adaptation of validation frameworks
+    \item Domain expertise for template design
+\end{itemize}
+
+However, the core principle - that small template sets can constrain LLM generation - likely transfers across structured code generation tasks.
+
+\subsubsection{Manual Template Development}
+
+While 16 templates cover 75 rules effectively, template creation required domain expertise and careful design (20 hours total). This represents a one-time cost but may limit rapid deployment to new domains without expert involvement.
+
+\subsubsection{LLM Dependence}
+
+Our approach relies on GPT-4's code generation capabilities. Performance may vary with:
+\begin{itemize}
+    \item Different LLMs (smaller models may struggle with constraint satisfaction)
+    \item Model updates (future versions may improve or regress on specific patterns)
+    \item Prompt sensitivity (slight variations in template presentation could affect results)
+\end{itemize}
+
+\subsubsection{Evaluation Scope}
+
+Our evaluation focuses on 75 rules from KDS 41 (foundation design). While diverse, this represents a subset of building codes. Broader evaluation across:
+\begin{itemize}
+    \item Other KDS series (structural, geotechnical, seismic)
+    \item Other building code standards (IBC, Eurocode, etc.)
+    \item More complex multi-page specifications
+\end{itemize}
+would strengthen generalizability claims.
+
+\subsection{Implications for Code Generation Research}
+
+\subsubsection{Template-Based Constraints}
+
+Our results challenge the assumption that larger models and datasets are the primary path to better code generation. For domain-specific tasks, \textbf{carefully designed constraints} may be more effective than scale alone. This suggests a hybrid approach: powerful LLMs + domain-specific guardrails.
+
+\subsubsection{Validation as First-Class Concern}
+
+The 19\% improvement from test refinement demonstrates that validation methodology deserves equal research attention to generation techniques. Future work should:
+\begin{itemize}
+    \item Develop systematic approaches to test quality assessment
+    \item Create type-aware test generation frameworks
+    \item Distinguish false negatives from true errors in benchmarks
+\end{itemize}
+
+\subsubsection{Structural vs Functional Quality}
+
+The 100\% vs 92.1\% gap provides a clear target for future research: semantic understanding of computational specifications. While architectural consistency is solved, logical correctness remains challenging. This suggests:
+\begin{itemize}
+    \item Formal specification languages as LLM inputs
+    \item Multi-step verification with symbolic execution
+    \item Hybrid approaches combining neural generation with symbolic validation
+\end{itemize}
+
+\subsection{Practical Deployment Considerations}
+
+For real-world deployment of KDS2Code or similar systems:
+
+\textbf{Recommended workflow:}
+\begin{enumerate}
+    \item Generate code with template-based approach (automatic)
+    \item Run 5-level smoke tests (automatic, $<$ 1 min per rule)
+    \item Flag failures for manual review (7.9\% of rules)
+    \item Deploy passing rules with confidence (92.1\% of rules)
+\end{enumerate}
+
+\textbf{Expected benefits:}
+\begin{itemize}
+    \item 92\% reduction in manual implementation effort
+    \item Consistent architectural patterns across all rules
+    \item Rapid updates when building codes change
+    \item Lower error rates vs pure manual implementation
+\end{itemize}
+
+\textbf{Remaining human oversight:}
+\begin{itemize}
+    \item Template library maintenance
+    \item Review of failed generations
+    \item Validation of complex edge cases
+    \item Domain expertise for ambiguous specifications
+\end{itemize}
+
+This represents a practical augmentation of human expertise rather than full automation.

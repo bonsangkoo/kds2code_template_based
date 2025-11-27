@@ -1,0 +1,48 @@
+═══════════════════════════════════════════════════════════════════
+                    PHASE 1: PDF EXTRACTION
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│ INPUT: KDS Standard PDF Document                               │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 1: PDF Text Extraction                                    │
+│                                                                 │
+│ Extract raw text while preserving:                             │
+│ • Line breaks and spacing                                      │
+│ • Font sizes and styles                                        │
+│ • Page numbers                                                 │
+│ • Special characters (①②③, 가나다)                            │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 2: Hierarchical Pattern Recognition                       │
+│                                                                 │
+│ Regex matching for 6 hierarchical levels:                      │
+│ • Chapter sections (4.1, 4.2)                                  │
+│ • Subsections (4.1.1)                                          │
+│ • Items (4.1.1.2)                                              │
+│ • Paragraphs ((1), (2))                                        │
+│ • Circles (①, ②, ③)                                            │
+│ • Subclauses (가, 나, 다)                                       │
+│                                                                 │
+│ + Boundary detection via lookahead patterns                    │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 3: Relationship Reconstruction                            │
+│                                                                 │
+│ For each section:                                              │
+│ • Detect parent (backward search)                              │
+│ • Build composite ID (e.g., "4.1.1.2 (1) ①")                   │
+│ • Link parent-child via parent_section_id                      │
+│ • Capture metadata (char_count, line_count)                    │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ OUTPUT: Structured JSON Sections                               │
+│ • Full 6-level hierarchy preserved                             │
+│ • Explicit parent-child relationships                          │
+│ • Section metadata included                                    │
+└─────────────────────────────────────────────────────────────────┘

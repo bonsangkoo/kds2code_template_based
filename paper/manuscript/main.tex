@@ -1,0 +1,52 @@
+\documentclass[conference]{IEEEtran}
+
+% Packages
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+% Define paths
+\graphicspath{{../figures/}}
+
+% Metadata
+\title{KDS2Code: Automated Translation of Korean Building Codes to Executable Python Using Template-Based LLM Generation}
+
+\author{
+\IEEEauthorblockN{Your Name}
+\IEEEauthorblockA{\textit{Department/Institution} \\
+\textit{University/Organization}\\
+City, Country \\
+email@example.com}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This paper presents KDS2Code, an automated pipeline for translating Korean building code standards (KDS) into executable Python code. Our approach combines PDF extraction, computational rule filtering, rule decomposition, and template-based LLM code generation to achieve 96\% generation success and 92.1\% functional correctness. We demonstrate that a small set of 16 manually crafted templates can effectively guide large language models in generating structurally valid and functionally correct code implementations across 75 distinct building code rules. We introduce a novel 5-level validation framework distinguishing structural validity (100\%) from functional correctness (92.1\%), revealing key insights about LLM code generation capabilities. Our error taxonomy shows that 70\% of validation failures stem from test methodology issues rather than code quality, highlighting the importance of type-aware validation infrastructure.
+\end{abstract}
+
+\begin{IEEEkeywords}
+code generation, large language models, building codes, template-based generation, automated compliance
+\end{IEEEkeywords}
+
+% Sections
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_methodology}
+\input{sections/04_experiments}
+\input{sections/05_results}
+\input{sections/06_discussion}
+\input{sections/07_conclusion}
+
+% References
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

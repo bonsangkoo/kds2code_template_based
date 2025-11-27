@@ -1,0 +1,797 @@
+{
+  "total_gt_rules": 11,
+  "loaded_successfully": 11,
+  "passed_validation": 8,
+  "average_correctness": 0.7272727272727273,
+  "individual_results": [
+    {
+      "section_id": "4.1.1.1 (1)",
+      "notebook_file": "KDS115015_04010101_01.ipynb",
+      "generated_file": "generated_KDS_4_1_1_1__1.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "longitudinal_allowable_bearing_capacity_of_pile_foundation",
+      "generated_function_name": "calculate_allowable_axial_capacity",
+      "manual_param_count": 2,
+      "generated_param_count": 2,
+      "test_cases_run": 8,
+      "test_cases_passed": 8,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'fOlalbcp': 1.0}",
+          "generated_output": "{'allowable_axial_capacity': 1.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'fOlalbcp': 10.0}",
+          "generated_output": "{'allowable_axial_capacity': 10.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'fOlalbcp': 100.0}",
+          "generated_output": "{'allowable_axial_capacity': 100.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'fOlalbcp': 0.5}",
+          "generated_output": "{'allowable_axial_capacity': 0.5}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0
+          ],
+          "manual_output": "{'fOlalbcp': 5.0}",
+          "generated_output": "{'allowable_axial_capacity': 5.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'fOlalbcp': 5.0}",
+          "generated_output": "{'allowable_axial_capacity': 5.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0
+          ],
+          "manual_output": "{'fOlalbcp': 50.0}",
+          "generated_output": "{'allowable_axial_capacity': 50.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            50.0,
+            100.0
+          ],
+          "manual_output": "{'fOlalbcp': 50.0}",
+          "generated_output": "{'allowable_axial_capacity': 50.0}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    },
+    {
+      "section_id": "4.1.1.1 (2)",
+      "notebook_file": "KDS115015_04010101_02.ipynb",
+      "generated_file": "generated_KDS_4_1_1_1__2.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "longitudinal_allowable_displacement_of_pile_foundation",
+      "generated_function_name": "check_allowable_displacement",
+      "manual_param_count": 2,
+      "generated_param_count": 2,
+      "test_cases_run": 8,
+      "test_cases_passed": 8,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'pass_fail': True}",
+          "generated_output": "{'is_valid': True}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'pass_fail': True}",
+          "generated_output": "{'is_valid': True}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'pass_fail': True}",
+          "generated_output": "{'is_valid': True}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'pass_fail': True}",
+          "generated_output": "{'is_valid': True}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0
+          ],
+          "manual_output": "{'pass_fail': True}",
+          "generated_output": "{'is_valid': True}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            50.0,
+            100.0
+          ],
+          "manual_output": "{'pass_fail': True}",
+          "generated_output": "{'is_valid': True}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    },
+    {
+      "section_id": "4.1.1.8 (1)",
+      "notebook_file": "KDS115015_04010108_01.ipynb",
+      "generated_file": "generated_KDS_4_1_1_8__1.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "allowable_pull_out_resistance_of_single_pile",
+      "generated_function_name": "calculate_allowable_pullout_resistance",
+      "manual_param_count": 3,
+      "generated_param_count": 3,
+      "test_cases_run": 7,
+      "test_cases_passed": 7,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'fOaporsp': 1.0}",
+          "generated_output": "{'allowable_pullout_resistance': 1.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'fOaporsp': 10.0}",
+          "generated_output": "{'allowable_pullout_resistance': 10.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'fOaporsp': 100.0}",
+          "generated_output": "{'allowable_pullout_resistance': 100.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'fOaporsp': 0.5}",
+          "generated_output": "{'allowable_pullout_resistance': 0.5}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0,
+            15.0
+          ],
+          "manual_output": "{'fOaporsp': 15.0}",
+          "generated_output": "{'allowable_pullout_resistance': 15.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            15.0,
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'fOaporsp': 5.0}",
+          "generated_output": "{'allowable_pullout_resistance': 5.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0,
+            25.0
+          ],
+          "manual_output": "{'fOaporsp': 25.0}",
+          "generated_output": "{'allowable_pullout_resistance': 25.0}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    },
+    {
+      "section_id": "4.1.4.1 (1)",
+      "notebook_file": "KDS115015_04010401_01.ipynb",
+      "generated_file": "generated_KDS_4_1_4_1__1.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": "Parameter count mismatch",
+      "same_function_name": false,
+      "same_param_count": false,
+      "manual_function_name": "allowable_compressive_stress_of_timber_pile",
+      "generated_function_name": "calculate_allowable_compression_stress",
+      "manual_param_count": 2,
+      "generated_param_count": 3,
+      "test_cases_run": 0,
+      "test_cases_passed": 0,
+      "test_case_details": [],
+      "functional_correctness": 0.0,
+      "validation_passed": false
+    },
+    {
+      "section_id": "4.1.4.2 (1)",
+      "notebook_file": "KDS115015_04010402_01.ipynb",
+      "generated_file": "generated_KDS_4_1_4_2__1.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": "Parameter count mismatch",
+      "same_function_name": false,
+      "same_param_count": false,
+      "manual_function_name": "allowable_compressive_stress_of_precast_concrete_pile",
+      "generated_function_name": "calculate_allowable_stress",
+      "manual_param_count": 2,
+      "generated_param_count": 1,
+      "test_cases_run": 0,
+      "test_cases_passed": 0,
+      "test_case_details": [],
+      "functional_correctness": 0.0,
+      "validation_passed": false
+    },
+    {
+      "section_id": "4.1.4.2 (2)",
+      "notebook_file": "KDS115015_04010402_02.ipynb",
+      "generated_file": "generated_KDS_4_1_4_2__2.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "allowable_load_of_precast_concrete_pile",
+      "generated_function_name": "check_and_calculate_strength_and_load",
+      "manual_param_count": 2,
+      "generated_param_count": 2,
+      "test_cases_run": 8,
+      "test_cases_passed": 8,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'fOallopc': 1.0, 'pass_fail': False}",
+          "generated_output": "{'allowable_load': 1.0, 'meets_requirement': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'fOallopc': 100.0, 'pass_fail': False}",
+          "generated_output": "{'allowable_load': 100.0, 'meets_requirement': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'fOallopc': 10000.0, 'pass_fail': True}",
+          "generated_output": "{'allowable_load': 10000.0, 'meets_requirement': True}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'fOallopc': 0.25, 'pass_fail': False}",
+          "generated_output": "{'allowable_load': 0.25, 'meets_requirement': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0
+          ],
+          "manual_output": "{'fOallopc': 50.0, 'pass_fail': False}",
+          "generated_output": "{'allowable_load': 50.0, 'meets_requirement': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'fOallopc': 50.0, 'pass_fail': False}",
+          "generated_output": "{'allowable_load': 50.0, 'meets_requirement': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0
+          ],
+          "manual_output": "{'fOallopc': 5000.0, 'pass_fail': True}",
+          "generated_output": "{'allowable_load': 5000.0, 'meets_requirement': True}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            50.0,
+            100.0
+          ],
+          "manual_output": "{'fOallopc': 5000.0, 'pass_fail': True}",
+          "generated_output": "{'allowable_load': 5000.0, 'meets_requirement': True}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    },
+    {
+      "section_id": "4.1.4.3 (1) ①",
+      "notebook_file": "KDS115015_04010403_01_01.ipynb",
+      "generated_file": "generated_KDS_4_1_4_3__1__1.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "long_term_allowable_compressive_stress_of_cast_in_place_concrete_pile",
+      "generated_function_name": "check_concrete_design_strength",
+      "manual_param_count": 2,
+      "generated_param_count": 2,
+      "test_cases_run": 8,
+      "test_cases_passed": 8,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            50.0,
+            100.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'is_valid': False}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    },
+    {
+      "section_id": "4.1.4.3 (1) ②",
+      "notebook_file": "KDS115015_04010403_01_02.ipynb",
+      "generated_file": "generated_KDS_4_1_4_3__1__2.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": "Parameter count mismatch",
+      "same_function_name": false,
+      "same_param_count": false,
+      "manual_function_name": "long_term_allowable_compressive_stress_of_cast_in_place_concrete_pile",
+      "generated_function_name": "check_concrete_strength",
+      "manual_param_count": 2,
+      "generated_param_count": 1,
+      "test_cases_run": 0,
+      "test_cases_passed": 0,
+      "test_case_details": [],
+      "functional_correctness": 0.0,
+      "validation_passed": false
+    },
+    {
+      "section_id": "4.1.5.2 (2)",
+      "notebook_file": "KDS115015_04010502_02.ipynb",
+      "generated_file": "generated_KDS_4_1_5_2__2.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "pile_spacing",
+      "generated_function_name": "check_pile_spacing_and_distance",
+      "manual_param_count": 3,
+      "generated_param_count": 3,
+      "test_cases_run": 7,
+      "test_cases_passed": 7,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'pass_fail': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'pass_fail': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'pass_fail': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'pass_fail': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0,
+            15.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'pass_fail': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            15.0,
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'pass_fail': False}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0,
+            25.0
+          ],
+          "manual_output": "{'pass_fail': False}",
+          "generated_output": "{'pass_fail': False}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    },
+    {
+      "section_id": "4.2.3.2 (1)",
+      "notebook_file": "KDS115015_04020302_01.ipynb",
+      "generated_file": "generated_KDS_4_2_3_2__1.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "vertical_ground_reaction_force_of_caisson_foundationground",
+      "generated_function_name": "calculate_vertical_ground_reaction",
+      "manual_param_count": 2,
+      "generated_param_count": 2,
+      "test_cases_run": 8,
+      "test_cases_passed": 8,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'fOvgrfcf': 1.0}",
+          "generated_output": "{'vertical_ground_reaction': 1.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'fOvgrfcf': 1.0}",
+          "generated_output": "{'vertical_ground_reaction': 1.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'fOvgrfcf': 1.0}",
+          "generated_output": "{'vertical_ground_reaction': 1.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'fOvgrfcf': 1.0}",
+          "generated_output": "{'vertical_ground_reaction': 1.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0
+          ],
+          "manual_output": "{'fOvgrfcf': 0.5}",
+          "generated_output": "{'vertical_ground_reaction': 0.5}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'fOvgrfcf': 2.0}",
+          "generated_output": "{'vertical_ground_reaction': 2.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0
+          ],
+          "manual_output": "{'fOvgrfcf': 2.0}",
+          "generated_output": "{'vertical_ground_reaction': 2.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            50.0,
+            100.0
+          ],
+          "manual_output": "{'fOvgrfcf': 0.5}",
+          "generated_output": "{'vertical_ground_reaction': 0.5}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    },
+    {
+      "section_id": "4.2.3.2 (3)",
+      "notebook_file": "KDS115015_04020302_03.ipynb",
+      "generated_file": "generated_KDS_4_2_3_2__3.py",
+      "manual_loaded": true,
+      "generated_loaded": true,
+      "load_error": null,
+      "same_function_name": false,
+      "same_param_count": true,
+      "manual_function_name": "total_subsidence_at_the_top_of_the_caisson",
+      "generated_function_name": "calculate_total_settlement",
+      "manual_param_count": 2,
+      "generated_param_count": 2,
+      "test_cases_run": 8,
+      "test_cases_passed": 8,
+      "test_case_details": [
+        {
+          "inputs": [
+            1.0,
+            1.0
+          ],
+          "manual_output": "{'fOtosetc': 2.0}",
+          "generated_output": "{'total_settlement': 2.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            10.0
+          ],
+          "manual_output": "{'fOtosetc': 20.0}",
+          "generated_output": "{'total_settlement': 20.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            100.0
+          ],
+          "manual_output": "{'fOtosetc': 200.0}",
+          "generated_output": "{'total_settlement': 200.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            0.5,
+            0.5
+          ],
+          "manual_output": "{'fOtosetc': 1.0}",
+          "generated_output": "{'total_settlement': 1.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            5.0,
+            10.0
+          ],
+          "manual_output": "{'fOtosetc': 15.0}",
+          "generated_output": "{'total_settlement': 15.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            10.0,
+            5.0
+          ],
+          "manual_output": "{'fOtosetc': 15.0}",
+          "generated_output": "{'total_settlement': 15.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            100.0,
+            50.0
+          ],
+          "manual_output": "{'fOtosetc': 150.0}",
+          "generated_output": "{'total_settlement': 150.0}",
+          "passed": true
+        },
+        {
+          "inputs": [
+            50.0,
+            100.0
+          ],
+          "manual_output": "{'fOtosetc': 150.0}",
+          "generated_output": "{'total_settlement': 150.0}",
+          "passed": true
+        }
+      ],
+      "functional_correctness": 1.0,
+      "validation_passed": true
+    }
+  ]
+}

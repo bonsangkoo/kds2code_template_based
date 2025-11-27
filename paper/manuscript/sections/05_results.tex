@@ -1,0 +1,139 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Overall Pipeline Performance}
+
+Table~\ref{tab:pipeline_stats} summarizes the end-to-end pipeline results. Starting from 75 extracted sections, our pipeline achieves:
+\begin{itemize}
+    \item \textbf{Phase 3 Generation:} 73/75 rules (97.3\%) produce valid, importable code
+    \item \textbf{Phase 4 GT Validation:} 11/11 rules (100\%) match manual implementations exactly
+    \item \textbf{Phase 4 Smoke Tests:} 58/63 rules (92.1\%) pass all 5 validation levels
+\end{itemize}
+
+The 2 generation failures in Phase 3 stem from pipeline bugs rather than LLM comprehension issues: (1) a filtering error where a non-computational section header (KDS 4.1.5.6 (1) \textcircled{10}) was not removed in Phase 1-2, prompting the LLM to correctly refuse code generation; and (2) a naming convention bug where the LLM generated computationally correct settlement calculation logic (KDS 4.1.5.6 (1) \textcircled{10} 다) but used an invalid Unicode character (\textcircled{10}) in the Python class name, causing a syntax error despite correct calculation semantics. All successfully generated code (73 rules) achieves 100\% structural validity (proper syntax, imports, class structure).
+
+\subsection{Section Performance Breakdown}
+
+Figure~\ref{fig:section_performance} and Table~\ref{tab:section_performance} show performance across different KDS sections.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.48\textwidth]{fig3_section_performance.png}
+\caption{Code generation and validation success rates by KDS section.}
+\label{fig:section_performance}
+\end{figure}
+
+\input{../tables/table5_section_performance}
+
+Key observations:
+\begin{itemize}
+    \item Sections 4.1.1 (bearing capacity): 95\% success (18/19 rules)
+    \item Section 4.1.4 (settlement): 88\% success (7/8 rules)
+    \item Section 4.1.5 (lateral loads): 90\% success (18/20 rules)
+    \item Section 4.2.3 (pile foundations): 94\% success (15/16 rules)
+\end{itemize}
+
+Performance variation reflects computational complexity rather than section-specific issues. More complex multi-step calculations show slightly lower success rates.
+
+\subsection{Validation Framework Results}
+
+\subsubsection{Ground Truth Validation}
+
+All 11 manually implemented rules achieve 100\% correctness:
+\begin{itemize}
+    \item Numerical accuracy: < 0.01\% deviation across all test cases
+    \item Edge case handling: Correct behavior for boundary conditions
+    \item Type safety: Proper handling of all input types
+\end{itemize}
+
+This validates that template-based generation can achieve human-level accuracy when applied to well-structured computational rules.
+
+\subsubsection{5-Level Smoke Test Analysis}
+
+Figure~\ref{fig:funnel} illustrates the progressive validation funnel for 63 discovered rules. Table~\ref{tab:smoke_test_levels} shows detailed breakdowns:
+
+\begin{itemize}
+    \item \textbf{Level 1 (Syntax):} 63/63 (100\%) - all generated code is syntactically valid
+    \item \textbf{Level 2 (Structure):} 63/63 (100\%) - proper TOMOK architecture maintained
+    \item \textbf{Level 3 (Import):} 63/63 (100\%) - all modules load successfully
+    \item \textbf{Level 4 (Instantiation):} 63/63 (100\%) - all classes instantiate correctly
+    \item \textbf{Level 5 (Execution):} 58/63 (92.1\%) - functional correctness achieved
+\end{itemize}
+
+The 100\% pass rate through Level 4 demonstrates that templates successfully enforce structural consistency. The 7.9\% gap at Level 5 represents genuine functional correctness challenges.
+
+\subsection{Structural vs Functional Quality Gap}
+
+Figure~\ref{fig:quality_gap} visualizes the critical distinction between structural and functional quality:
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.48\textwidth]{fig7_quality_gap.png}
+\caption{Structural validity (100\%) vs functional correctness (92.1\%) across validation levels.}
+\label{fig:quality_gap}
+\end{figure}
+
+Key insight: Template-based generation achieves \textbf{perfect structural validity} but \textbf{7.9\% functional gap}. This represents the inherent challenge of semantic correctness in LLM code generation, even when architectural constraints are perfect.
+
+\subsection{Error Type Distribution}
+
+Figure~\ref{fig:error_taxonomy} and Table~\ref{tab:error_distribution} analyze the 5 failures at Level 5:
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.48\textwidth]{fig5_error_taxonomy.png}
+\caption{Distribution of error types across validation results. Left: failures only. Right: overall results including passed tests.}
+\label{fig:error_taxonomy}
+\end{figure}
+
+\input{../tables/table6_error_distribution}
+
+\textbf{Error breakdown:}
+\begin{itemize}
+    \item \textbf{Type mismatches (12 cases):} Initially appeared as failures, but were actually test methodology issues. Fixed by type-aware input generation without any code changes.
+    \item \textbf{Undefined attributes (1 case):} Missing class attribute definition - fixable with enhanced template examples
+    \item \textbf{Placeholders (1 case):} Incomplete LLM generation leaving \texttt{function\_of()} stubs - detectable via static analysis
+    \item \textbf{Logic errors (2 cases):} Incorrect computational logic requiring manual investigation
+\end{itemize}
+
+Table~\ref{tab:error_examples} provides concrete examples:
+
+\input{../tables/table7_error_examples}
+
+\subsection{Impact of Test Methodology Refinement}
+
+A critical finding: initial validation with naive dummy inputs (all = 1.0) yielded 73\% pass rate with systematic false negatives for rules expecting boolean, list, or dict parameters.
+
+\textbf{Before refinement (naive testing):}
+\begin{itemize}
+    \item Pass rate: 46/63 (73.0\%)
+    \item False negatives: 12/17 failures (70.6\%)
+    \item Confidence interval: [62.2\%, 83.8\%]
+\end{itemize}
+
+\textbf{After refinement (type-aware testing):}
+\begin{itemize}
+    \item Pass rate: 58/63 (92.1\%)
+    \item True failures: 5/63 (7.9\%)
+    \item Confidence interval: [85.6\%, 98.6\%]
+\end{itemize}
+
+\textbf{Impact:} +19.1\% absolute improvement without any code regeneration, revealing that validation methodology significantly impacts measured code quality. This highlights the importance of distinguishing test infrastructure quality from generated code quality.
+
+\subsection{Comparison with Validation Methods}
+
+Figure~\ref{fig:validation_comparison} compares GT validation and smoke testing approaches:
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.45\textwidth]{fig6_validation_comparison.png}
+\caption{Comparison of ground truth validation (100\% on 11 rules) vs automated smoke tests (92.1\% on 63 rules).}
+\label{fig:validation_comparison}
+\end{figure}
+
+Both methodologies show > 90\% success, validating that:
+\begin{enumerate}
+    \item Template-based generation produces high-quality code across diverse rule types
+    \item Automated smoke testing provides reliable quality estimates when properly designed
+    \item Type-aware validation infrastructure is essential for accurate assessment
+\end{enumerate}

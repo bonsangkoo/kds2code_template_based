@@ -1,0 +1,16 @@
+\begin{table}[h]
+\centering
+\caption{Example Error Cases from Smoke Tests}
+\label{tab:error_examples}
+\begin{tabular}{p{2cm}p{5cm}p{6cm}}
+\toprule
+\textbf{Error Type} & \textbf{Rule ID} & \textbf{Error Message} \\
+\midrule
+Type Mismatch & 4.1.1.2 (1-2) & \texttt{Expected bool, got float} \\
+Type Mismatch & 4.1.1.4 (2) & \texttt{Expected list, got float} \\
+Undefined Attr & 4.1.1.4 (1-2) & \texttt{'KDS\\_4\\_1\\_1\\_4\\_\\_1\\_\\_2' object has no attribute } \\
+Placeholder & 4.1.1.5 (3) & \texttt{name 'function\\_of' is not defined} \\
+Logic Error & 4.1.5.6 (1-10) & \texttt{unhashable type: dict} \\
+\bottomrule
+\end{tabular}
+\end{table}

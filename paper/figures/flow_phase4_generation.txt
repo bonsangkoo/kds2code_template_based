@@ -1,0 +1,64 @@
+═══════════════════════════════════════════════════════════════════
+           PHASE 4: TEMPLATE-BASED CODE GENERATION
+═══════════════════════════════════════════════════════════════════
+
+┌───────────────────────┐  ┌────────────────────────────────────┐
+│ Atomic Rules          │  │ 16 Expert Templates                │
+│ (from Phase 3)        │  │ (KDS 24, 14, 41, 17)               │
+└───────────────────────┘  └────────────────────────────────────┘
+           ↓                              ↓
+           └──────────────┬───────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 1: Template Selection                                     │
+│                                                                 │
+│ Adaptive few-shot learning:                                    │
+│ • GT rules → 1-shot (simpler, well-defined)                    │
+│ • Discovered rules → 2-shot (more complex)                     │
+│                                                                 │
+│ Select templates by pattern similarity                         │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 2: Prompt Construction                                    │
+│                                                                 │
+│ Build LLM prompt with:                                         │
+│ • System instructions (TOMOK framework requirements)           │
+│ • Selected template(s) as few-shot examples                    │
+│ • Target rule text (Korean)                                    │
+│ • Section ID for class naming                                  │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 3: LLM Inference                                          │
+│                                                                 │
+│ GPT-4 generates:                                               │
+│ • Complete TOMOK RuleUnit class                                │
+│ • Proper imports and decorators                                │
+│ • Type-annotated method signatures                             │
+│ • Computational logic based on Korean text                     │
+│ • Return wrapped in RuleUnitResult                             │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 4: Code Extraction and Formatting                         │
+│                                                                 │
+│ Parse LLM response:                                            │
+│ • Extract code from markdown blocks                            │
+│ • Normalize class names (handle Unicode)                       │
+│ • Validate Python syntax (AST parsing)                         │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 5: Post-Generation Validation                             │
+│                                                                 │
+│ Quick structural checks:                                       │
+│ • Contains required TOMOK components                           │
+│ • Class name matches section ID                                │
+│ • Method signature is type-annotated                           │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ OUTPUT: Python TOMOK RuleUnit Programs                         │
+│ One .py file per atomic rule                                   │
+└─────────────────────────────────────────────────────────────────┘

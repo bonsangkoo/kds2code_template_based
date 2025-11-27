@@ -1,0 +1,68 @@
+{
+  "iteration": 3,
+  "regenerated_rules": [
+    "4.1.4.1 (1)",
+    "4.1.4.2 (1)",
+    "4.1.4.3 (1) ①",
+    "4.1.4.3 (1) ②"
+  ],
+  "improvements": [
+    "Added percentage constraint examples",
+    "Added critical rules for percentage patterns",
+    "Emphasized two-parameter validation for percentage checks"
+  ],
+  "total": 4,
+  "syntax_valid": 4,
+  "structure_valid": 4,
+  "fully_valid": 4,
+  "individual_results": [
+    {
+      "section_id": "4.1.4.1 (1)",
+      "rule_text": "나무말뚝의 허용압축응력은 소나무, 낙엽송, 미송의 경우 5 MPa, 기타 수종의 경우는 상시 습윤상태에서의\n허용압축응력과 5 MPa 중 작은 값을 택하며, 허용압축하중은 나무말뚝의 최소단면에 대해 산정한다.",
+      "generated_code": "import tomok\n\nclass KDS_4_1_4_1__1(tomok.RuleUnit):\n    priority = 1\n    acc_able = False\n    author = '국가건설기준센터'\n    ref_code = 'KDS 11 50 15 4.1.4.1 (1)'\n    ref_date = '2021-05-12'\n    doc_date = '2025-10-12'\n    title = '나무말뚝의 허용압축응력'\n\n    @tomok.rule_method\n    def calculate_allowable_compression_stress(self, tree_type: str, wet_compression_stress: float, min_section: float) -> tomok.RuleUnitResult:\n        '''나무말뚝의 허용압축응력은 소나무, 낙엽송, 미송의 경우 5 MPa, 기타 수종의 경우는 상시 습윤상태에서의\n        허용압축응력과 5 MPa 중 작은 값을 택하며, 허용압축하중은 나무말뚝의 최소단면에 대해 산정한다.\n\n        Args:\n            tree_type (str): 나무 종류\n            wet_compression_stress (float): 상시 습윤상태에서의 허용압축응력\n            min_section (float): 나무말뚝의 최소단면\n\n        Returns:\n            allowable_compression_load (float): 허용압축하중\n        '''\n        assert isinstance(tree_type, str)\n        assert isinstance(wet_compression_stress, float)\n        assert isinstance(min_section, float)\n\n        # If tree type is pine, deciduous pine, or fir, allowable stress is 5 MPa\n        if tree_type in ['소나무', '낙엽송', '미송']:\n            allowable_stress = 5.0\n        else:\n            # For other tree types, allowable stress is the smaller of wet compression stress and 5 MPa\n            allowable_stress = min(wet_compression_stress, 5.0)\n\n        # Allowable compression load is calculated based on the minimum section of the pile\n        allowable_compression_load = allowable_stress * min_section\n\n        return tomok.RuleUnitResult(\n            result_variables={\n                \"allowable_compression_load\": allowable_compression_load\n            }\n        )",
+      "syntax_valid": true,
+      "syntax_error": null,
+      "structure_valid": true,
+      "has_import": true,
+      "has_class": true,
+      "has_decorator": true,
+      "model": "gpt-4"
+    },
+    {
+      "section_id": "4.1.4.2 (1)",
+      "rule_text": "기성콘크리트말뚝의 장기 허용압축응력은 콘크리트 설계기준강도의 최대 1/4까지를 적용할 수 있으며, 단기\n허용압축응력은 장기 허용압축응력의 1.5배로 한다.",
+      "generated_code": "import tomok\n\nclass KDS_4_1_4_2__1(tomok.RuleUnit):\n    priority = 1\n    acc_able = False\n    author = '국가건설기준센터'\n    ref_code = 'KDS 4.1.4.2 (1)'\n    ref_date = '2021-05-12'\n    doc_date = '2025-10-12'\n    title = '기성콘크리트말뚝의 장기 허용압축응력과 단기 허용압축응력'\n\n    @tomok.rule_method\n    def calculate_allowable_stress(self, design_strength: float) -> tomok.RuleUnitResult:\n        '''기성콘크리트말뚝의 장기 허용압축응력과 단기 허용압축응력을 계산한다.\n\n        Args:\n            design_strength (float): 콘크리트 설계기준강도\n\n        Returns:\n            long_term_stress (float): 장기 허용압축응력\n            short_term_stress (float): 단기 허용압축응력\n        '''\n        assert isinstance(design_strength, float)\n\n        # 장기 허용압축응력은 콘크리트 설계기준강도의 최대 1/4까지를 적용\n        long_term_stress = design_strength * 0.25\n\n        # 단기 허용압축응력은 장기 허용압축응력의 1.5배로 한다\n        short_term_stress = long_term_stress * 1.5\n\n        return tomok.RuleUnitResult(\n            result_variables={\n                \"long_term_stress\": long_term_stress,\n                \"short_term_stress\": short_term_stress\n            }\n        )",
+      "syntax_valid": true,
+      "syntax_error": null,
+      "structure_valid": true,
+      "has_import": true,
+      "has_class": true,
+      "has_decorator": true,
+      "model": "gpt-4"
+    },
+    {
+      "section_id": "4.1.4.3 (1) ①",
+      "rule_text": "말뚝본체의 전부 또는 일부의 콘크리트가 물 또는 흙탕물 중에 타설될 경우는 콘크리트 설계기준강도의\n20% 이하",
+      "generated_code": "import tomok\n\nclass KDS_4_1_4_3__1__1(tomok.RuleUnit):\n    priority = 1\n    acc_able = False\n    author = '국가건설기준센터'\n    ref_code = 'KDS 4.1.4.3 (1) ①'\n    ref_date = '2021-05-12'\n    doc_date = '2025-10-12'\n    title = '말뚝본체의 콘크리트 설계기준강도'\n\n    @tomok.rule_method\n    def check_concrete_strength(self, concrete_strength: float, design_strength: float) -> tomok.RuleUnitResult:\n        '''말뚝본체의 전부 또는 일부의 콘크리트가 물 또는 흙탕물 중에 타설될 경우는 콘크리트 설계기준강도의 20% 이하\n\n        Args:\n            concrete_strength (float): 말뚝본체의 콘크리트 강도\n            design_strength (float): 콘크리트 설계기준강도\n\n        Returns:\n            is_valid (bool): 콘크리트 강도가 설계기준강도의 20% 이하인지 여부\n        '''\n        assert isinstance(concrete_strength, float)\n        assert isinstance(design_strength, float)\n\n        # Check if concrete strength is less than or equal to 20% of design strength\n        is_valid = concrete_strength <= design_strength * 0.2\n\n        return tomok.RuleUnitResult(\n            result_variables={{\n                \"is_valid\": is_valid\n            }}\n        )",
+      "syntax_valid": true,
+      "syntax_error": null,
+      "structure_valid": true,
+      "has_import": true,
+      "has_class": true,
+      "has_decorator": true,
+      "model": "gpt-4"
+    },
+    {
+      "section_id": "4.1.4.3 (1) ②",
+      "rule_text": "말뚝본체 콘크리트 타설을 위한 굴착구멍에 물 또는 흙탕물이 없는 상태에서 콘크리트가 타설될 경우 또는\n수중타설콘크리트에 대한 조치가 있는 경우는 콘크리트 설계기준강도의 25% 또는 8.5 MPa 이하\n4.1.4.4 강말뚝",
+      "generated_code": "import tomok\n\nclass KDS_4_1_4_3__1__2(tomok.RuleUnit):\n    priority = 1\n    acc_able = False\n    author = '국가건설기준센터'\n    ref_code = 'KDS 4.1.4.3 (1) ②'\n    ref_date = '2021-05-12'\n    doc_date = '2025-10-12'\n    title = '말뚝본체 콘크리트 타설을 위한 굴착구멍에 물 또는 흙탕물이 없는 상태에서 콘크리트가 타설될 경우 또는 수중타설콘크리트에 대한 조치가 있는 경우는 콘크리트 설계기준강도의 25% 또는 8.5 MPa 이하'\n\n    @tomok.rule_method\n    def check_concrete_strength(self, concrete_strength: float, design_strength: float) -> tomok.RuleUnitResult:\n        '''말뚝본체 콘크리트 타설을 위한 굴착구멍에 물 또는 흙탕물이 없는 상태에서 콘크리트가 타설될 경우 또는 수중타설콘크리트에 대한 조치가 있는 경우는 콘크리트 설계기준강도의 25% 또는 8.5 MPa 이하\n\n        Args:\n            concrete_strength (float): 콘크리트 강도\n            design_strength (float): 설계 강도\n\n        Returns:\n            is_valid (bool): 콘크리트 강도가 설계 강도의 25% 또는 8.5 MPa 이하인지 여부\n        '''\n        assert isinstance(concrete_strength, float)\n        assert isinstance(design_strength, float)\n\n        # Implement the computational logic from the Korean text\n        max_allowed = min(design_strength * 0.25, 8.5)\n        is_valid = concrete_strength <= max_allowed\n\n        return tomok.RuleUnitResult(\n            result_variables={{\n                \"is_valid\": is_valid\n            }}\n        )",
+      "syntax_valid": true,
+      "syntax_error": null,
+      "structure_valid": true,
+      "has_import": true,
+      "has_class": true,
+      "has_decorator": true,
+      "model": "gpt-4"
+    }
+  ]
+}

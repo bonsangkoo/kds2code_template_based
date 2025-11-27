@@ -1,0 +1,2575 @@
+{
+  "document": {
+    "code": "KDS 11 50 15",
+    "title": "깊은기초 설계기준",
+    "title_en": "Deep Foundation Design Standard",
+    "pdf_path": "../전체 취합본/KDS_Ruleunit_취합본_250912/KDS 11 50 15/KDS 11 50 15_extracted.pdf",
+    "characteristics": {
+      "has_formulas": false,
+      "has_tables": false,
+      "has_figures": false,
+      "is_text_based": true,
+      "is_pre_cleaned": true
+    },
+    "hierarchy": {
+      "levels": [
+        "1.1",
+        "1.1.1",
+        "4.1.1.1",
+        "(1)",
+        "①",
+        "가"
+      ],
+      "patterns": {
+        "chapter_section": "\\d+\\.\\d+",
+        "subsection": "\\d+\\.\\d+\\.\\d+",
+        "item": "\\d+\\.\\d+\\.\\d+\\.\\d+",
+        "paragraph": "\\(\\d+\\)",
+        "circle": "[①-⑳]",
+        "subclause": "[가-힣]\\."
+      }
+    }
+  },
+  "extraction": {
+    "total_pages": 15,
+    "total_chars": 11571,
+    "chars_removed": 0,
+    "method": "conventional"
+  },
+  "parsed_rules": [
+    {
+      "section_id": "1.1",
+      "title": "말뚝의 축방향 지지력과 변위",
+      "full_text": "말뚝의 축방향 지지력과 변위\n\n4.1.1.1 말뚝기초의 축방향 허용지지력과 허용변위",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 46,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.1.2",
+      "title": "말뚝본체의 허용압축하중",
+      "full_text": "말뚝본체의 허용압축하중",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 12,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.1.3",
+      "title": "지반의 축방향 허용압축지지력",
+      "full_text": "지반의 축방향 허용압축지지력",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.1.4",
+      "title": "재하시험에 의한 축방향 허용압축지지력 결정",
+      "full_text": "재하시험에 의한 축방향 허용압축지지력 결정",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 23,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.1.5",
+      "title": "항타공식에 의한 축방향 허용압축지지력의 결정",
+      "full_text": "항타공식에 의한 축방향 허용압축지지력의 결정",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 24,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.1.6",
+      "title": "무리말뚝의 축방향 압축지지력",
+      "full_text": "무리말뚝의 축방향 압축지지력",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.1.7",
+      "title": "말뚝의 부주면마찰력",
+      "full_text": "말뚝의 부주면마찰력",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.1.8",
+      "title": "말뚝의 축방향 허용인발저항력",
+      "full_text": "말뚝의 축방향 허용인발저항력",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.1.9",
+      "title": "말뚝기초의 침하",
+      "full_text": "말뚝기초의 침하",
+      "level": "subsection",
+      "parent_section_id": "1.1",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.2",
+      "title": "말뚝의 횡방향 허용지지력",
+      "full_text": "말뚝의 횡방향 허용지지력\n\n4.1.2.1 말뚝의 횡방향 지지력",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 34,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.2.2",
+      "title": "외말뚝",
+      "full_text": "외말뚝",
+      "level": "subsection",
+      "parent_section_id": "1.2",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.2.3",
+      "title": "무리말뚝",
+      "full_text": "무리말뚝",
+      "level": "subsection",
+      "parent_section_id": "1.2",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.2.4",
+      "title": "횡방향 허용지지력 저감",
+      "full_text": "횡방향 허용지지력 저감",
+      "level": "subsection",
+      "parent_section_id": "1.2",
+      "char_count": 12,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.2.5",
+      "title": "횡방향 지반반력계수",
+      "full_text": "횡방향 지반반력계수",
+      "level": "subsection",
+      "parent_section_id": "1.2",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.3",
+      "title": "말뚝의 스프링정수",
+      "full_text": "말뚝의 스프링정수\n\n4.1.3.1 말뚝의 축방향 스프링정수",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 32,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.3.1",
+      "title": "관련 법규",
+      "full_text": "관련 법규\n\n· 내용 없음",
+      "level": "subsection",
+      "parent_section_id": "1.3",
+      "char_count": 14,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.3.2",
+      "title": "관련 기준",
+      "full_text": "관련 기준\n\n·KDS 11 10 05 지반설계 일반사항",
+      "level": "subsection",
+      "parent_section_id": "1.3",
+      "char_count": 30,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.3.2 (1)",
+      "title": "(1)",
+      "full_text": "이 기준은 각종 토목구조물과 건축구조물에 사용되는 말뚝기초의 설계에 적용되며, 이 기준의 1.6을 검토하여 결\n정하여야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "1.3.2",
+      "char_count": 70,
+      "line_count": 2
+    },
+    {
+      "section_id": "1.3.2 (2)",
+      "title": "(2)",
+      "full_text": "기초의 변위는 상부구조물에 유해한 영향을 주지 않아야 하며, 축방향 및 횡방향 변위에 대해서도 검토하여야 한\n다.",
+      "level": "paragraph",
+      "parent_section_id": "1.3.2",
+      "char_count": 63,
+      "line_count": 2
+    },
+    {
+      "section_id": "1.3.2 (3)",
+      "title": "(3)",
+      "full_text": "기초의 설계는 안정성 외에 경제성, 시공성, 환경영향 등을 검토하여야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "1.3.2",
+      "char_count": 42,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.3.2 (4)",
+      "title": "(4)",
+      "full_text": "기초의 설계는 그 시공방법(타입공법, 매입공법, 현장타설공법)을 고려하여 검토하여야 한다.\n\n2. 조사 및 계획",
+      "level": "paragraph",
+      "parent_section_id": "1.3.2",
+      "char_count": 62,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.4",
+      "title": "용어의 정의",
+      "full_text": "용어의 정의\n\n·극한지지력: 구조물을 지지할 수 있는 지반의 최대 저항력",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 40,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.4.2",
+      "title": "기성콘크리트말뚝",
+      "full_text": "기성콘크리트말뚝",
+      "level": "subsection",
+      "parent_section_id": "1.4",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.4.3",
+      "title": "현장타설 콘크리트말뚝",
+      "full_text": "현장타설 콘크리트말뚝",
+      "level": "subsection",
+      "parent_section_id": "1.4",
+      "char_count": 11,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.4.4",
+      "title": "강말뚝",
+      "full_text": "강말뚝",
+      "level": "subsection",
+      "parent_section_id": "1.4",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.5",
+      "title": "말뚝기초 설계",
+      "full_text": "말뚝기초 설계\n\n4.1.5.1 설계 시 고려사항",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 26,
+      "line_count": 3
+    },
+    {
+      "section_id": "1.5.2",
+      "title": "말뚝간격과 말뚝배열",
+      "full_text": "말뚝간격과 말뚝배열",
+      "level": "subsection",
+      "parent_section_id": "1.5",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.5.3",
+      "title": "말뚝기초의 반력",
+      "full_text": "말뚝기초의 반력",
+      "level": "subsection",
+      "parent_section_id": "1.5",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.5.4",
+      "title": "말뚝기초의 설계절차",
+      "full_text": "말뚝기초의 설계절차",
+      "level": "subsection",
+      "parent_section_id": "1.5",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.5.5",
+      "title": "말뚝재하시험",
+      "full_text": "말뚝재하시험",
+      "level": "subsection",
+      "parent_section_id": "1.5",
+      "char_count": 6,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.5.6",
+      "title": "특수한 조건에 있는 말뚝기초의 설계",
+      "full_text": "특수한 조건에 있는 말뚝기초의 설계",
+      "level": "subsection",
+      "parent_section_id": "1.5",
+      "char_count": 19,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.5.7",
+      "title": "말뚝과 확대기초의 결합부",
+      "full_text": "말뚝과 확대기초의 결합부",
+      "level": "subsection",
+      "parent_section_id": "1.5",
+      "char_count": 13,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.6",
+      "title": "무리말뚝의 축방향 압축지지력",
+      "full_text": "무리말뚝의 축방향 압축지지력",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.7",
+      "title": "말뚝의 부주면마찰력",
+      "full_text": "말뚝의 부주면마찰력",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.8",
+      "title": "말뚝의 축방향 허용인발저항력",
+      "full_text": "말뚝의 축방향 허용인발저항력",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "1.9",
+      "title": "말뚝기초의 침하",
+      "full_text": "말뚝기초의 침하",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.1",
+      "title": "적용범위",
+      "full_text": "적용범위",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.2",
+      "title": "지반의 허용지지력",
+      "full_text": "지반의 허용지지력\n\n4.2.2.1 케이슨 기초지반의 허용연직지지력",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 36,
+      "line_count": 3
+    },
+    {
+      "section_id": "2.2.2",
+      "title": "케이슨기초 저면 지반의 허용연직지지력",
+      "full_text": "케이슨기초 저면 지반의 허용연직지지력",
+      "level": "subsection",
+      "parent_section_id": "2.2",
+      "char_count": 20,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.2.3",
+      "title": "케이슨기초 전면 지반의 허용수평지지력",
+      "full_text": "케이슨기초 전면 지반의 허용수평지지력",
+      "level": "subsection",
+      "parent_section_id": "2.2",
+      "char_count": 20,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.3",
+      "title": "지반반력 및 침하량",
+      "full_text": "지반반력 및 침하량\n\n4.2.3.1 일반사항",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 24,
+      "line_count": 3
+    },
+    {
+      "section_id": "2.3.2",
+      "title": "고려사항",
+      "full_text": "고려사항",
+      "level": "subsection",
+      "parent_section_id": "2.3",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.3.3",
+      "title": "탄성변위량",
+      "full_text": "탄성변위량",
+      "level": "subsection",
+      "parent_section_id": "2.3",
+      "char_count": 5,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.3.4",
+      "title": "압밀침하량",
+      "full_text": "압밀침하량",
+      "level": "subsection",
+      "parent_section_id": "2.3",
+      "char_count": 5,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.4",
+      "title": "횡방향 허용지지력 저감",
+      "full_text": "횡방향 허용지지력 저감",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 12,
+      "line_count": 1
+    },
+    {
+      "section_id": "2.5",
+      "title": "횡방향 지반반력계수",
+      "full_text": "횡방향 지반반력계수",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "3.2",
+      "title": "관련 기준",
+      "full_text": "관련 기준\n\n·KDS 11 10 05 지반설계 일반사항",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 30,
+      "line_count": 3
+    },
+    {
+      "section_id": "3.3",
+      "title": "탄성변위량",
+      "full_text": "탄성변위량",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 5,
+      "line_count": 1
+    },
+    {
+      "section_id": "3.4",
+      "title": "압밀침하량",
+      "full_text": "압밀침하량",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 5,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1",
+      "title": "말뚝기초",
+      "full_text": "말뚝기초",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1",
+      "title": "말뚝의 축방향 지지력과 변위",
+      "full_text": "말뚝의 축방향 지지력과 변위\n\n4.1.1.1 말뚝기초의 축방향 허용지지력과 허용변위",
+      "level": "subsection",
+      "parent_section_id": "4.1",
+      "char_count": 46,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.1",
+      "title": "말뚝기초의 축방향 허용지지력과 허용변위",
+      "full_text": "말뚝기초의 축방향 허용지지력과 허용변위",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 21,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.1 (1)",
+      "title": "(1)",
+      "full_text": "말뚝기초의 축방향 허용지지력은 말뚝본체의 허용압축하중과 지반의 허용지지력 중 작은 값으로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.1",
+      "char_count": 53,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.1 (2)",
+      "title": "(2)",
+      "full_text": "말뚝기초의 축방향 허용변위는 상부 구조물의 허용변위량 이내로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.1",
+      "char_count": 37,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2",
+      "title": "말뚝본체의 허용압축하중",
+      "full_text": "말뚝본체의 허용압축하중",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 12,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (1)",
+      "title": "(1)",
+      "full_text": "강말뚝",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.2",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (1) ①",
+      "title": "①",
+      "full_text": "강말뚝 본체의 허용압축하중은 강재의 허용압축응력에 본체의 유효단면적을 곱한 값에 세장비(말뚝 지름에\n대한 길이의 비) 및 말뚝이음에 의한 지지하중 감소를 고려하여 결정한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (1)",
+      "char_count": 96,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (1) ① 다",
+      "title": "다",
+      "full_text": "② 강말뚝 본체의 유효단면적은 구조물 사용기간 중의 부식을 공제한 값으로 하되, 부식을 공제할 때에는 육상\n말뚝과 해상말뚝으로 구분하여 고려한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (1) ①",
+      "char_count": 79,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (1) ②",
+      "title": "②",
+      "full_text": "강말뚝 본체의 유효단면적은 구조물 사용기간 중의 부식을 공제한 값으로 하되, 부식을 공제할 때에는 육상\n말뚝과 해상말뚝으로 구분하여 고려한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (1)",
+      "char_count": 79,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (1) ② 다",
+      "title": "다",
+      "full_text": "③ 지하수에 의해 부식이 우려되는 경우에는 강재 부식 방지공을 검토하고, 이 조건을 고려하여 강말뚝 본체의\n허용압축하중을 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (1) ②",
+      "char_count": 71,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (1) ③",
+      "title": "③",
+      "full_text": "지하수에 의해 부식이 우려되는 경우에는 강재 부식 방지공을 검토하고, 이 조건을 고려하여 강말뚝 본체의\n허용압축하중을 결정한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (1)",
+      "char_count": 71,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (1) ③ 다",
+      "title": "다",
+      "full_text": "(2) 기성 콘크리트말뚝\n① RC(Reinforced Concrete)말뚝 본체의 허용압축하중은 콘크리트의 허용압축응력에 콘크리트의 단면적을\n곱한 값에 세장비 및 말뚝이음에 의한 지지하중 감소를 고려하여 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (1) ③",
+      "char_count": 117,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.2 (2)",
+      "title": "(2)",
+      "full_text": "기성 콘크리트말뚝",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.2",
+      "char_count": 9,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (2) ①",
+      "title": "①",
+      "full_text": "RC(Reinforced Concrete)말뚝 본체의 허용압축하중은 콘크리트의 허용압축응력에 콘크리트의 단면적을\n곱한 값에 세장비 및 말뚝이음에 의한 지지하중 감소를 고려하여 결정한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (2)",
+      "char_count": 103,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (2) ① 다",
+      "title": "다",
+      "full_text": "② PC(Prestressed Concrete)말뚝 및 PHC(Pretensioned spun High strength Concrete)말뚝 본체의 허\n용압축하중은 콘크리트의 허용압축응력에 콘크리트의 단면적을 곱한 값에 프리스트레싱의 영향을 고려하고,\n세장비 및 말뚝이음에 의한 지지하중 감소를 고려하여 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (2) ①",
+      "char_count": 173,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.2 (2) ②",
+      "title": "②",
+      "full_text": "PC(Prestressed Concrete)말뚝 및 PHC(Pretensioned spun High strength Concrete)말뚝 본체의 허\n용압축하중은 콘크리트의 허용압축응력에 콘크리트의 단면적을 곱한 값에 프리스트레싱의 영향을 고려하고,\n세장비 및 말뚝이음에 의한 지지하중 감소를 고려하여 결정한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (2)",
+      "char_count": 173,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.2 (2) ② 다",
+      "title": "다",
+      "full_text": "③ 지하수에 의해 부식이 우려되는 경우에는 부식 방지공을 검토하여야 하며, 이 조건을 고려하여 말뚝 본체의\n허용압축하중을 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (2) ②",
+      "char_count": 71,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (2) ③",
+      "title": "③",
+      "full_text": "지하수에 의해 부식이 우려되는 경우에는 부식 방지공을 검토하여야 하며, 이 조건을 고려하여 말뚝 본체의\n허용압축하중을 결정한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (2)",
+      "char_count": 71,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (2) ③ 다",
+      "title": "다",
+      "full_text": "(3) 현장타설 콘크리트말뚝\n① 현장타설 콘크리트말뚝 본체의 허용압축하중은 콘크리트와 보강재로 구분하여 허용압축하중을 각각 산정\n한 다음, 이 두 값을 합한 값에 세장비에 의한 지지하중 감소를 고려하여 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (2) ③",
+      "char_count": 116,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.2 (3)",
+      "title": "(3)",
+      "full_text": "현장타설 콘크리트말뚝",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.2",
+      "char_count": 11,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (3) ①",
+      "title": "①",
+      "full_text": "현장타설 콘크리트말뚝 본체의 허용압축하중은 콘크리트와 보강재로 구분하여 허용압축하중을 각각 산정\n한 다음, 이 두 값을 합한 값에 세장비에 의한 지지하중 감소를 고려하여 결정한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (3)",
+      "char_count": 100,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.2 (3) ① 다",
+      "title": "다",
+      "full_text": "② 콘크리트의 허용압축하중은 콘크리트의 허용압축응력에 콘크리트의 단면적을 곱한 값으로 한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (3) ①",
+      "char_count": 49,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (3) ②",
+      "title": "②",
+      "full_text": "콘크리트의 허용압축하중은 콘크리트의 허용압축응력에 콘크리트의 단면적을 곱한 값으로 한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (3)",
+      "char_count": 49,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (3) ② 다",
+      "title": "다",
+      "full_text": "③ 보강재의 허용압축하중은 보강재의 허용압축응력에 보강재의 단면적을 곱한 값으로 한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (3) ②",
+      "char_count": 46,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (3) ③",
+      "title": "③",
+      "full_text": "보강재의 허용압축하중은 보강재의 허용압축응력에 보강재의 단면적을 곱한 값으로 한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (3)",
+      "char_count": 46,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (3) ③ 다",
+      "title": "다",
+      "full_text": "④ 지하수에 의해 부식이 우려되는 경우에는 부식 방지공을 고려하여 말뚝 본체의 허용압축하중을 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (3) ③",
+      "char_count": 55,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (3) ④",
+      "title": "④",
+      "full_text": "지하수에 의해 부식이 우려되는 경우에는 부식 방지공을 고려하여 말뚝 본체의 허용압축하중을 결정한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (3)",
+      "char_count": 55,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (3) ④ 다",
+      "title": "다",
+      "full_text": "(4) 기타 종류의 말뚝\n① 합성말뚝, 복합말뚝, 마이크로파일 등의 본체 허용압축하중은 해당 재료에 대해 필요한 구조계산을 실시하\n여 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (3) ④",
+      "char_count": 78,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.2 (4)",
+      "title": "(4)",
+      "full_text": "기타 종류의 말뚝",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.2",
+      "char_count": 9,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.2 (4) ①",
+      "title": "①",
+      "full_text": "합성말뚝, 복합말뚝, 마이크로파일 등의 본체 허용압축하중은 해당 재료에 대해 필요한 구조계산을 실시하\n여 결정한다.\n4.1.1.3 지반의 축방향 허용압축지지력",
+      "level": "circle",
+      "parent_section_id": "4.1.1.2 (4)",
+      "char_count": 88,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.2 (4) ① 다",
+      "title": "다",
+      "full_text": "① 구조물의 중요도가 높거나 대규모 공사에서는 시험시공말뚝을 설치하여 압축재하시험으로부터 지반의 축방\n향 허용압축지지력을 확인하며, 하중전이특성을 고려한 말뚝의 하중지지거동을 파악하여 허용압축지지력을 평\n가하는 데 이용한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.2 (4) ①",
+      "char_count": 123,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.3",
+      "title": "지반의 축방향 허용압축지지력",
+      "full_text": "지반의 축방향 허용압축지지력",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.3 (1)",
+      "title": "(1)",
+      "full_text": "외말뚝 조건에서 지반의 축방향 허용압축지지력은 축방향 극한압축지지력을 소정의 안전율로 나눈 값으로 한\n다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.3",
+      "char_count": 59,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.3 (2)",
+      "title": "(2)",
+      "full_text": "안전율은 축방향 극한압축지지력을 산정하는 방법의 신뢰도에 따라 적용한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.3",
+      "char_count": 40,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.3 (3)",
+      "title": "(3)",
+      "full_text": "말뚝의 축방향 압축지지력은 다음과 같이 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.3",
+      "char_count": 27,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.3 (3) ①",
+      "title": "①",
+      "full_text": "구조물의 중요도가 높거나 대규모 공사에서는 시험시공말뚝을 설치하여 압축재하시험으로부터 지반의 축방\n향 허용압축지지력을 확인하며, 하중전이특성을 고려한 말뚝의 하중지지거동을 파악하여 허용압축지지력을 평\n가하는 데 이용한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.3 (3)",
+      "char_count": 123,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.3 (3) ① 다",
+      "title": "다",
+      "full_text": "② 공사 규모가 작거나 제반 여건상 시험시공말뚝 설치와 압축재하시험이 곤란한 경우에는 지반조사와 토질시\n험 결과를 이용한 정역학적 지지력공식을 이용하거나, 표준관입시험, 정적관입시험, 공내재하시험 등과 같은 원\n위치시험 결과를 이용한 경험식에 의하여 축방향 극한압축지지력을 계산할 수 있",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.3 (3) ①",
+      "char_count": 160,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.3 (3) ②",
+      "title": "②",
+      "full_text": "공사 규모가 작거나 제반 여건상 시험시공말뚝 설치와 압축재하시험이 곤란한 경우에는 지반조사와 토질시\n험 결과를 이용한 정역학적 지지력공식을 이용하거나, 표준관입시험, 정적관입시험, 공내재하시험 등과 같은 원\n위치시험 결과를 이용한 경험식에 의하여 축방향 극한압축지지력을 계산할 수 있다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.3 (3)",
+      "char_count": 160,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.3 (3) ② 다",
+      "title": "다",
+      "full_text": "③ 경험식에 의한 축방향 압축지지력 산정방법은 신뢰도가 낮기 때문에 공사 초기에 실제 말뚝을 대상으로 압축\n재하시험을 실시하여 축방향 허용압축지지력을 확인하여야 한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.3 (3) ②",
+      "char_count": 91,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.3 (3) ③",
+      "title": "③",
+      "full_text": "경험식에 의한 축방향 압축지지력 산정방법은 신뢰도가 낮기 때문에 공사 초기에 실제 말뚝을 대상으로 압축\n재하시험을 실시하여 축방향 허용압축지지력을 확인하여야 한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.3 (3)",
+      "char_count": 91,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.3 (3) ③ 다",
+      "title": "다",
+      "full_text": "4.1.1.4 재하시험에 의한 축방향 허용압축지지력 결정\n(1) 말뚝기초의 압축재하시험은 고정하중을 적재하거나 지반앵커의 인발저항력 또는 반력말뚝의 마찰력을 이용\n한 압축 정재하시험, 말뚝본체에 미리 설치된 가압잭(또는 가압셀)을 이용한 양방향재하시험, 동적하중을 재하하\n는 동재하시험 방법 등이 있으며 다음 사항을 고려하여 실시한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.3 (3) ③",
+      "char_count": 185,
+      "line_count": 4
+    },
+    {
+      "section_id": "4.1.1.3 (4)",
+      "title": "(4)",
+      "full_text": "항타공법으로 말뚝을 시공하는 경우에는 파동이론분석을 실시하여 항타장비 선정, 항타시공 관입성 및 지반\n의 축방향 극한압축지지력 등을 검토하되, 시험시공말뚝 설치 시 동적거동측정을 실시하여 이를 확인한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.3",
+      "char_count": 113,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.3 (5)",
+      "title": "(5)",
+      "full_text": "말뚝의 지지력은 시공의 영향이 크므로 본말뚝 시공 전에 시험시공말뚝을 설치하고 그 결과를 검토하여 설계\n심도, 말뚝길이, 시공방법 등의 적정성을 확인하여 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.3",
+      "char_count": 91,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.3 (6)",
+      "title": "(6)",
+      "full_text": "암반에 근입된 대구경 현장타설말뚝에서 선단 소켓부가 인위적으로 거칠게 시공된 경우에는 굴착공벽의 거칠\n기를 평가하고 이를 고려하여 주면마찰력을 산정할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.3",
+      "char_count": 89,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.4",
+      "title": "재하시험에 의한 축방향 허용압축지지력 결정",
+      "full_text": "재하시험에 의한 축방향 허용압축지지력 결정",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 23,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.4 (1)",
+      "title": "(1)",
+      "full_text": "말뚝기초의 압축재하시험은 고정하중을 적재하거나 지반앵커의 인발저항력 또는 반력말뚝의 마찰력을 이용\n한 압축 정재하시험, 말뚝본체에 미리 설치된 가압잭(또는 가압셀)을 이용한 양방향재하시험, 동적하중을 재하하\n는 동재하시험 방법 등이 있으며 다음 사항을 고려하여 실시한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.4",
+      "char_count": 151,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.4 (1) ①",
+      "title": "①",
+      "full_text": "말뚝의 압축지지력은 지반조건에 따라 말뚝을 시공한 후 경과한 시간에 따라 변화하므로 이에 대한 확인이\n필요한 경우 동일한 말뚝에 대하여 시공 후 일정한 시간이 경과한 조건에서 압축재하시험을 실시한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.4 (1)",
+      "char_count": 111,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.4 (1) ① 다",
+      "title": "다",
+      "full_text": "② 동재하시험은 실시 기술자의 자질에 따라 그 신뢰도가 영향을 받으므로 이러한 문제를 해결할 수 있도록 계\n획되어야 하며, 필요한 경우 동일한 말뚝에 대해 수행된 정재하시험 결과와 비교 평가하는 등 동재하시험 결과\n의 신뢰도를 확인하는 절차를 거치도록 한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.4 (1) ①",
+      "char_count": 142,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.4 (1) ②",
+      "title": "②",
+      "full_text": "동재하시험은 실시 기술자의 자질에 따라 그 신뢰도가 영향을 받으므로 이러한 문제를 해결할 수 있도록 계\n획되어야 하며, 필요한 경우 동일한 말뚝에 대해 수행된 정재하시험 결과와 비교 평가하는 등 동재하시험 결과\n의 신뢰도를 확인하는 절차를 거치도록 한다.",
+      "level": "circle",
+      "parent_section_id": "4.1.1.4 (1)",
+      "char_count": 142,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.4 (1) ② 다",
+      "title": "다",
+      "full_text": "① 확대기초 근입부의 연직저항 또는 횡저항을 고려한 말뚝기초\n② 지반면 위에 돌출된 말뚝본체에 횡하중이 작용되는 말뚝기초\n③ 동일한 확대기초에 길이가 현저히 다른 말뚝이 있는 말뚝기초\n④ 비탈면 위에 설치되는 말뚝기초\n⑤ 횡방향 변위량을 특별히 제한하지 않는 말뚝기초\n⑥ 세굴을 고려하여야 하는 말뚝기초\n⑦ 단일 현장타설말뚝 기초\n⑧ 단층파쇄대에 설치되는 말뚝기초\n⑨ 연약지반이 매우 깊은 곳에 설치되는 말뚝기초\n⑩ 저진동 및 저소음 공법으로 설치되는 매입말뚝 기초\n4.1.5.7 말뚝과 확대기초의 결합부\n\n(1) 말뚝과 확대기초의 결합방식은 강결합과 힌지결합 등이 있으며, 구조물의 특성에 따라 각각 규정된 방법으로\n선정하되 결합부에 생기는 모든 응력들에 대해 안전하도록 설계하여야 한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.4 (1) ②",
+      "char_count": 384,
+      "line_count": 14
+    },
+    {
+      "section_id": "4.1.1.4 (2)",
+      "title": "(2)",
+      "full_text": "재하시험에 의한 허용압축지지력은 항복하중의 1/2 및 극한하중의 1/3 중 작은 값으로 하고, 재하시험을 하\n지 않는 경우에는 지지력 산정식에 의해 구해지는 극한지지력의 1/3 중에서 가장 작은 값으로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.4",
+      "char_count": 116,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.4 (4)",
+      "title": "(4)",
+      "full_text": "압축재하시험의 최소 실시수량은 지반조건에 큰 변화가 없는 경우 전체 말뚝 수량의 1% 이상(말뚝이 100개\n미만인 경우에도 최소 1개)을 실시하되, 시설물별 기준에서 별도의 실시수량을 정하고 있는 경우 해당 기준을 따\n른다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.4",
+      "char_count": 125,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.4 (5)",
+      "title": "(5)",
+      "full_text": "지형 및 지반조건, 시공장비, 말뚝종류 등 제반 시공조건이 변경될 때는 시험횟수를 추가하도록 시방서에 명\n시하여야 하며, 구조물의 종류와 특성, 중요도 등을 고려하여 발주처와 협의하여 실시수량을 별도로 정할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.4",
+      "char_count": 121,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.5",
+      "title": "항타공식에 의한 축방향 허용압축지지력의 결정",
+      "full_text": "항타공식에 의한 축방향 허용압축지지력의 결정",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 24,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.5 (1)",
+      "title": "(1)",
+      "full_text": "항타공식을 사용한 압축지지력 추정은 사용 해머의 효율에 크게 영향을 받으므로 동재하시험으로 해머의 효\n율을 주기적으로 실측한 값을 반영한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.5",
+      "char_count": 78,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.5 (2)",
+      "title": "(2)",
+      "full_text": "항타공식 계산결과는 항타시의 말뚝의 압축지지력이므로 시간경과효과를 추가로 고려한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.5",
+      "char_count": 46,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.5 (3)",
+      "title": "(3)",
+      "full_text": "항타공식에 의한 압축지지력 추정 방식은 간편하지만 신뢰도가 낮으므로 동재하시험으로 얻은 실측 해머효율\n과 시간경과효과를 고려하는 경우에도 항타공식 계산 결과는 시공관리 목적으로만 사용한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.5",
+      "char_count": 105,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.6",
+      "title": "무리말뚝의 축방향 압축지지력",
+      "full_text": "무리말뚝의 축방향 압축지지력",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.6 (1)",
+      "title": "(1)",
+      "full_text": "무리말뚝의 축방향 압축지지력은 외말뚝의 축방향 압축지지력에 말뚝 및 지반조건에 따라 적합한 무리말뚝\n효과를 고려하여 산정하며, 이를 위하여 탄성해석, 탄소성해석 등에 의한 무리말뚝해석을 실시할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.6",
+      "char_count": 113,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.7",
+      "title": "말뚝의 부주면마찰력",
+      "full_text": "말뚝의 부주면마찰력",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (1)",
+      "title": "(1)",
+      "full_text": "말뚝의 부주면마찰력은 말뚝과 지반의 상대적인 침하거동에 따라 발생하는 하향력으로서 말뚝기초의 지지력\n과 침하에 영향을 미치며, 다음과 같은 경우에 고려해야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 90,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.7 (1) ①",
+      "title": "①",
+      "full_text": "기초지반에 점토, 실트 또는 유기질토와 같은 압축성 지반이 분포하는 경우",
+      "level": "circle",
+      "parent_section_id": "4.1.1.7 (1)",
+      "char_count": 40,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (1) ②",
+      "title": "②",
+      "full_text": "② 말뚝기초와 인접하여 쌓기가 예상되거나, 최근에 쌓기가 실시된 경우",
+      "level": "circle",
+      "parent_section_id": "4.1.1.7 (1)",
+      "char_count": 38,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (1) ③",
+      "title": "③",
+      "full_text": "기초지반의 지하수위가 저하되는 경우",
+      "level": "circle",
+      "parent_section_id": "4.1.1.7 (1)",
+      "char_count": 19,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (1) ④",
+      "title": "④",
+      "full_text": "느슨한 사질토에 액상화가 예상되는 경우",
+      "level": "circle",
+      "parent_section_id": "4.1.1.7 (1)",
+      "char_count": 21,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (1) ④ 다",
+      "title": "다",
+      "full_text": "① 말뚝본체의 전부 또는 일부의 콘크리트가 물 또는 흙탕물 중에 타설될 경우는 콘크리트 설계기준강도의\n20% 이하\n② 말뚝본체 콘크리트 타설을 위한 굴착구멍에 물 또는 흙탕물이 없는 상태에서 콘크리트가 타설될 경우 또는\n수중타설콘크리트에 대한 조치가 있는 경우는 콘크리트 설계기준강도의 25% 또는 8.5 MPa 이하\n4.1.4.4 강말뚝\n(1) 강말뚝의 장기 허용압축응력은 일반적으로 부식부분을 제외한 단면에 대해 재료의 항복응력과 국부좌굴응력\n을 고려하여 결정한",
+      "level": "subclause",
+      "parent_section_id": "4.1.1.7 (1) ④",
+      "char_count": 260,
+      "line_count": 7
+    },
+    {
+      "section_id": "4.1.1.7 (2)",
+      "title": "(2)",
+      "full_text": "부주면마찰력의 크기는 중립면의 위치, 침하지반의 특성, 말뚝재료의 특성을 고려하여 산정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 51,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (3)",
+      "title": "(3)",
+      "full_text": "무리말뚝에 대해서는 무리말뚝 효과를 고려한 부주면마찰력을 적용할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 41,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (4)",
+      "title": "(4)",
+      "full_text": "부주면마찰력이 발생하는 지반조건에서는 선단지지력의 크기, 주면마찰력의 크기 및 분포를 판단할 수 있는\n하중전이시험이 포함된 압축재하시험을 실시하여 축방향 허용압축지지력을 결정할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 104,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.7 (5)",
+      "title": "(5)",
+      "full_text": "부주면마찰력이 큰 경우에는 부주면마찰력 감소방법을 적용할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 37,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.7 (6)",
+      "title": "(6)",
+      "full_text": "액상화에 의해 발생된 말뚝 부주면마찰력은 다른 하중조합에 포함하여 고려해야 하며, 액상화로 인한 말뚝의\n부주면마찰력은 압밀침하에 의한 말뚝 부주면마찰력과 조합하지 않는다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 95,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.7 (7)",
+      "title": "(7)",
+      "full_text": "일시적으로 작용하는 하중(지진하중, 풍하중, 빙하중, 충돌하중, 제동하중 등)으로 인해 말뚝 부주면마찰력이\n감소되는 것을 말뚝기초 설계에 고려한다면, 이들 하중과 동일한 하중을 말뚝 부주면마찰력에서 감소시켜야 한\n다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 121,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.1.7 (8)",
+      "title": "(8)",
+      "full_text": "말뚝의 부주면마찰력과 활하중 또는 일시적으로 작용하는 하중은 동시에 조합하여 고려하지 않는다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.7",
+      "char_count": 52,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.8",
+      "title": "말뚝의 축방향 허용인발저항력",
+      "full_text": "말뚝의 축방향 허용인발저항력",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.8 (1)",
+      "title": "(1)",
+      "full_text": "외말뚝의 허용인발저항력은 지반의 축방향 허용인발저항력에 말뚝의 무게를 더한 값과 말뚝본체의 허용인발\n하중 중 작은 값으로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.8",
+      "char_count": 71,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.8 (2)",
+      "title": "(2)",
+      "full_text": "지반의 축방향 허용인발저항력은 인발재하시험을 실시하여 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.8",
+      "char_count": 35,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.8 (3)",
+      "title": "(3)",
+      "full_text": "인발재하시험 결과를 얻을 수 없는 경우에는 압축재하시험 결과로부터 얻어진 극한압축주면마찰력으로부터\n허용인발저항력을 추정할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.8",
+      "char_count": 73,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.8 (4)",
+      "title": "(4)",
+      "full_text": "무리말뚝의 허용인발저항력에 대해서는 무리말뚝의 영향을 고려한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.8",
+      "char_count": 35,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.9",
+      "title": "말뚝기초의 침하",
+      "full_text": "말뚝기초의 침하",
+      "level": "item",
+      "parent_section_id": "4.1.1",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.9 (1)",
+      "title": "(1)",
+      "full_text": "침하에 의한 구조물의 안정성을 판정할 때에는 외말뚝의 침하량, 무리말뚝의 침하량, 부주면마찰력에 의한 외\n말뚝의 침하량, 부주면마찰력에 의한 무리말뚝의 침하량 및 부등침하량 등을 고려하여야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.9",
+      "char_count": 109,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.1.9 (2)",
+      "title": "(2)",
+      "full_text": "허용침하량은 상부구조물의 구조형식, 사용재료, 용도, 중요성 및 침하의 시간적 특성 등에 의해 정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.9",
+      "char_count": 57,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.1.9 (3)",
+      "title": "(3)",
+      "full_text": "외말뚝의 침하량은 압축 정재하시험을 실시하여 판정하는 것이 가장 바람직하며, 압축 정재하시험 결과를 얻\n을 수 없는 경우에는 침하량 산정 공식이나 해석적 기법을 이용하여 추정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.1.9",
+      "char_count": 100,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.2",
+      "title": "말뚝의 횡방향 허용지지력",
+      "full_text": "말뚝의 횡방향 허용지지력\n\n4.1.2.1 말뚝의 횡방향 지지력",
+      "level": "subsection",
+      "parent_section_id": "4.1",
+      "char_count": 34,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.2.1",
+      "title": "말뚝의 횡방향 지지력",
+      "full_text": "말뚝의 횡방향 지지력",
+      "level": "item",
+      "parent_section_id": "4.1.2",
+      "char_count": 11,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.1 (1)",
+      "title": "(1)",
+      "full_text": "말뚝의 횡방향 지지력은 말뚝에 발생하는 휨응력이 말뚝재료의 허용휨응력 이내가 되는 값이며, 말뚝머리의\n횡방향 변위량이 상부구조에서 정해지는 허용변위량을 넘어서지 않는 조건을 만족시키는 가장 큰 값으로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.1",
+      "char_count": 115,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.2.2",
+      "title": "외말뚝",
+      "full_text": "외말뚝",
+      "level": "item",
+      "parent_section_id": "4.1.2",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.2 (1)",
+      "title": "(1)",
+      "full_text": "외말뚝의 횡방향 허용지지력은 횡방향재하시험을 실시하여 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.2",
+      "char_count": 35,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.2 (2)",
+      "title": "(2)",
+      "full_text": "횡방향재하시험을 실시할 수 없는 경우에는 탄성보 방법 및 극한 평형법과 같은 해석적 방법 또는 프레셔미터\n결과를 이용한 방법으로 횡방향 허용지지력을 추정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.2",
+      "char_count": 88,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.2.2 (3)",
+      "title": "(3)",
+      "full_text": "말뚝의 횡방향재하시험을 실시하더라도 실제 구조물의 하중조건과 다른 경우에는 시험결과와 실제 하중조건\n을 검토하여 적합한 방법(자료에 의한 경험적 방법)으로 해석한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.2",
+      "char_count": 92,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.2.2 (4)",
+      "title": "(4)",
+      "full_text": "경사말뚝과 연직말뚝으로 이루어진 구조물 기초에 작용하는 수평력은 모두 경사말뚝에 의해서 지지되는 것으\n로 할 수 있으며, 이 경우 경사말뚝에 작용하는 수평력은 각 경사말뚝의 축방향 지지력에 의해서만 저항하는 것으\n로 설계할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.2",
+      "char_count": 130,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.2.3",
+      "title": "무리말뚝",
+      "full_text": "무리말뚝",
+      "level": "item",
+      "parent_section_id": "4.1.2",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.3 (1)",
+      "title": "(1)",
+      "full_text": "무리말뚝의 횡방향 허용지지력은 말뚝중심 간격에 따른 영향을 고려한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.3",
+      "char_count": 38,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.3 (2)",
+      "title": "(2)",
+      "full_text": "무리말뚝 효과에 대해서는 무리말뚝의 횡방향재하시험을 실시하여 확인한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.3",
+      "char_count": 39,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.3 (3)",
+      "title": "(3)",
+      "full_text": "무리말뚝의 횡방향재하시험을 실시할 수 없는 경우에는 해석적 방법으로 추정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.3",
+      "char_count": 43,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.4",
+      "title": "횡방향 허용지지력 저감",
+      "full_text": "횡방향 허용지지력 저감",
+      "level": "item",
+      "parent_section_id": "4.1.2",
+      "char_count": 12,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.4 (1)",
+      "title": "(1)",
+      "full_text": "주기적으로나 장기적으로 횡방향 하중을 받는 조건에서의 횡방향 허용지지력은 정적인 하중조건으로 결정된\n횡방향 허용지지력에 횡방향 지반반력계수 등을 감소시켜 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.4",
+      "char_count": 91,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.2.5",
+      "title": "횡방향 지반반력계수",
+      "full_text": "횡방향 지반반력계수",
+      "level": "item",
+      "parent_section_id": "4.1.2",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.2.5 (1)",
+      "title": "(1)",
+      "full_text": "말뚝기초의 설계에 이용되는 횡방향 지반반력계수는 말뚝의 횡방향재하시험을 통한 하중-변위량 곡선에서\n역산하여 구하며, 지반조사 및 토질시험 결과를 이용하여 추정할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.2.5",
+      "char_count": 95,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.3",
+      "title": "말뚝의 스프링정수",
+      "full_text": "말뚝의 스프링정수\n\n4.1.3.1 말뚝의 축방향 스프링정수",
+      "level": "subsection",
+      "parent_section_id": "4.1",
+      "char_count": 32,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.3.1",
+      "title": "말뚝의 축방향 스프링정수",
+      "full_text": "말뚝의 축방향 스프링정수",
+      "level": "item",
+      "parent_section_id": "4.1.3",
+      "char_count": 13,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.3.1 (1)",
+      "title": "(1)",
+      "full_text": "외말뚝의 축방향 스프링정수는 압축재하시험을 통한 하중-침하량 곡선으로부터 결정하며, 기존의 압축재하\n시험에 기초한 추정식, 토질시험 및 현장시험의 결과를 이용하여 추정할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.3.1",
+      "char_count": 100,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.3.2",
+      "title": "말뚝의 축직각방향 스프링정수",
+      "full_text": "말뚝의 축직각방향 스프링정수",
+      "level": "item",
+      "parent_section_id": "4.1.3",
+      "char_count": 15,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.3.2 (1)",
+      "title": "(1)",
+      "full_text": "외말뚝의 축직각방향 스프링정수는 횡방향 지반반력계수를 이용하여 탄성지반 위의 보이론을 기초로 산정한\n다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.3.2",
+      "char_count": 58,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.4",
+      "title": "말뚝재료의 허용응력",
+      "full_text": "말뚝재료의 허용응력\n\n4.1.4.1 나무말뚝",
+      "level": "subsection",
+      "parent_section_id": "4.1",
+      "char_count": 24,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.4.1",
+      "title": "나무말뚝",
+      "full_text": "나무말뚝",
+      "level": "item",
+      "parent_section_id": "4.1.4",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.4.1 (1)",
+      "title": "(1)",
+      "full_text": "나무말뚝의 허용압축응력은 소나무, 낙엽송, 미송의 경우 5 MPa, 기타 수종의 경우는 상시 습윤상태에서의\n허용압축응력과 5 MPa 중 작은 값을 택하며, 허용압축하중은 나무말뚝의 최소단면에 대해 산정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.4.1",
+      "char_count": 115,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.4.2",
+      "title": "기성콘크리트말뚝",
+      "full_text": "기성콘크리트말뚝",
+      "level": "item",
+      "parent_section_id": "4.1.4",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.4.2 (1)",
+      "title": "(1)",
+      "full_text": "기성콘크리트말뚝의 장기 허용압축응력은 콘크리트 설계기준강도의 최대 1/4까지를 적용할 수 있으며, 단기\n허용압축응력은 장기 허용압축응력의 1.5배로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.4.2",
+      "char_count": 86,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.4.2 (2)",
+      "title": "(2)",
+      "full_text": "콘크리트의 설계기준강도는 35 MPa 이상으로 하고 허용하중은 말뚝의 최소단면으로결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.4.2",
+      "char_count": 50,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.4.3",
+      "title": "현장타설 콘크리트말뚝",
+      "full_text": "현장타설 콘크리트말뚝",
+      "level": "item",
+      "parent_section_id": "4.1.4",
+      "char_count": 11,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.4.3 (1)",
+      "title": "(1)",
+      "full_text": "현장타설 콘크리트말뚝의 장기 허용압축응력은 시공 시의 상황에 따라 다음과 같이 정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.4.3",
+      "char_count": 48,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.4.3 (1) ①",
+      "title": "①",
+      "full_text": "말뚝본체의 전부 또는 일부의 콘크리트가 물 또는 흙탕물 중에 타설될 경우는 콘크리트 설계기준강도의\n20% 이하",
+      "level": "circle",
+      "parent_section_id": "4.1.4.3 (1)",
+      "char_count": 61,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.4.3 (1) ②",
+      "title": "②",
+      "full_text": "말뚝본체 콘크리트 타설을 위한 굴착구멍에 물 또는 흙탕물이 없는 상태에서 콘크리트가 타설될 경우 또는\n수중타설콘크리트에 대한 조치가 있는 경우는 콘크리트 설계기준강도의 25% 또는 8.5 MPa 이하\n4.1.4.4 강말뚝",
+      "level": "circle",
+      "parent_section_id": "4.1.4.3 (1)",
+      "char_count": 123,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.4.3 (1) ② 다",
+      "title": "다",
+      "full_text": "① 예비설계\n② 검증시험(proof test)\n③ 예비설계의 보완\n\n(2) 검증시험이란 해당공사에서 말뚝의 시공방법 설정, 말뚝지지력의 평가, 말뚝의 길이 결정, 말뚝의 하중지지거\n동의 확인 등을 위하여 실시하는 시험을 말한",
+      "level": "subclause",
+      "parent_section_id": "4.1.4.3 (1) ②",
+      "char_count": 125,
+      "line_count": 6
+    },
+    {
+      "section_id": "4.1.4.4",
+      "title": "강말뚝",
+      "full_text": "강말뚝",
+      "level": "item",
+      "parent_section_id": "4.1.4",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.4.4 (1)",
+      "title": "(1)",
+      "full_text": "강말뚝의 장기 허용압축응력은 일반적으로 부식부분을 제외한 단면에 대해 재료의 항복응력과 국부좌굴응력\n을 고려하여 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.4.4",
+      "char_count": 68,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.4.4 (2)",
+      "title": "(2)",
+      "full_text": "강말뚝의 부식은 말뚝이 설치되는 지역조건 및 환경조건에 따라 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.4.4",
+      "char_count": 39,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.4.4 (3)",
+      "title": "(3)",
+      "full_text": "단기 허용압축응력은 장기 허용압축응력의 1.5배로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.4.4",
+      "char_count": 31,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5",
+      "title": "말뚝기초 설계",
+      "full_text": "말뚝기초 설계\n\n4.1.5.1 설계 시 고려사항",
+      "level": "subsection",
+      "parent_section_id": "4.1",
+      "char_count": 26,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.5.1",
+      "title": "설계 시 고려사항",
+      "full_text": "설계 시 고려사항",
+      "level": "item",
+      "parent_section_id": "4.1.5",
+      "char_count": 9,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (1)",
+      "title": "(1)",
+      "full_text": "말뚝에 작용하는 압축, 인장, 전단, 휨응력이 모두 허용응력 범위 안에 있어야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 47,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (2)",
+      "title": "(2)",
+      "full_text": "말뚝과 기초 푸팅의 연결부, 말뚝의 이음부 등은 확실하게 시공할 수 있도록 설계한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 47,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (3)",
+      "title": "(3)",
+      "full_text": "말뚝의 부식, 풍화, 화학적 침해 등에 대하여 적합한 대책을 강구한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 39,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (4)",
+      "title": "(4)",
+      "full_text": "침식, 세굴 또는 인접지반의 굴착, 지하수 변동 등에 대한 검토와 대책을 수립한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 46,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (5)",
+      "title": "(5)",
+      "full_text": "말뚝을 소요 지지층까지 관입시킬 수 있는 공법을 선정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 32,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (6)",
+      "title": "(6)",
+      "full_text": "시공 시 발생할 수 있는 소음, 진동 등은 환경기준을 만족하여야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 39,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (7)",
+      "title": "(7)",
+      "full_text": "지반의 액상화 가능성에 대하여 검토한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 22,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.1 (8)",
+      "title": "(8)",
+      "full_text": "말뚝종류 선정, 시공장비 선택, 시공법 선정, 지지층 선정, 시멘트풀 보강 여부, 무리말뚝 시공으로 인한 말뚝\n솟아오름 가능성 등에 대하여 검토한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.1",
+      "char_count": 83,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.2",
+      "title": "말뚝간격과 말뚝배열",
+      "full_text": "말뚝간격과 말뚝배열",
+      "level": "item",
+      "parent_section_id": "4.1.5",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.2 (1)",
+      "title": "(1)",
+      "full_text": "말뚝의 배열은 연직하중 작용점에 대하여 가능한 한 대칭을 이루며 각 말뚝의 하중 분담률이 큰 차이가 나지\n않도록 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.2",
+      "char_count": 66,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.2 (2)",
+      "title": "(2)",
+      "full_text": "말뚝중심 간격은 최소한 말뚝지름의 2.5배 이상, 기초측면과 말뚝중심 간의 거리는 최소 말뚝지름의 1.25배\n이상으로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.2",
+      "char_count": 69,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.3",
+      "title": "말뚝기초의 반력",
+      "full_text": "말뚝기초의 반력",
+      "level": "item",
+      "parent_section_id": "4.1.5",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.3 (1)",
+      "title": "(1)",
+      "full_text": "말뚝기초의 연직하중은 말뚝에 의해서만 지지되는 것으로 간주하며 기초 푸팅의 지지효과는 무시한다. 다만,\n기초 푸팅의 지지효과에 대하여 충분히 신뢰할 수 있는 경우에는 이를 고려한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.3",
+      "char_count": 101,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.3 (2)",
+      "title": "(2)",
+      "full_text": "말뚝기초의 횡방향 하중은 말뚝에 의해서 지지되는 것으로 하되, 다만 기초의 깊이가 깊고 뒤채움이 잘 다져져\n서 횡방향 하중을 분담할 수 있다고 판단될 때에는 기초 측면의 횡방향 지지력을 고려할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.3",
+      "char_count": 113,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.3 (3)",
+      "title": "(3)",
+      "full_text": "기초에 큰 횡방향 하중이 작용할 때에는 경사말뚝을 배치하여 횡방향 하중을 분담하게 할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.3",
+      "char_count": 53,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.4",
+      "title": "말뚝기초의 설계절차",
+      "full_text": "말뚝기초의 설계절차",
+      "level": "item",
+      "parent_section_id": "4.1.5",
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.4 (1)",
+      "title": "(1)",
+      "full_text": "말뚝기초의 설계는 다음의 절차를 거쳐 수행한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.4",
+      "char_count": 26,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.4 (1) ①",
+      "title": "①",
+      "full_text": "예비설계",
+      "level": "circle",
+      "parent_section_id": "4.1.5.4 (1)",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.4 (1) ②",
+      "title": "②",
+      "full_text": "검증시험(proof test)",
+      "level": "circle",
+      "parent_section_id": "4.1.5.4 (1)",
+      "char_count": 16,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.4 (1) ③",
+      "title": "③",
+      "full_text": "예비설계의 보완",
+      "level": "circle",
+      "parent_section_id": "4.1.5.4 (1)",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.4 (1) ③ 다",
+      "title": "다",
+      "full_text": "① 관련시험규정\n② 지지력\n③ 변위량\n④ 건전도\n⑤ 시공방법과 장비의 적합성\n⑥ 시간경과에 따른 말뚝지지력 변화\n⑦ 부주면마찰력\n⑧ 하중전이 특성\n⑨ 시험횟수와 방법\n⑩ 시험실시 시기\n⑪ 시험 및 결과분석 요원의 신뢰도\n\n(3) 압축재하시험을 동재하시험방법으로 적용할 경우 시공장비의 성능 확인, 장비의 적합성 판정, 지반조건 확\n인, 말뚝의 건전도 판정, 지지력 확인 등을 목적으로 실시하여야 하며, 4.1.1.4(1) ① 및 ②를 고려하여 말뚝지지\n력의 시간경과효과 및 시험품질을 검증할 수 있",
+      "level": "subclause",
+      "parent_section_id": "4.1.5.4 (1) ③",
+      "char_count": 278,
+      "line_count": 15
+    },
+    {
+      "section_id": "4.1.5.4 (2)",
+      "title": "(2)",
+      "full_text": "검증시험이란 해당공사에서 말뚝의 시공방법 설정, 말뚝지지력의 평가, 말뚝의 길이 결정, 말뚝의 하중지지거\n동의 확인 등을 위하여 실시하는 시험을 말한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.4",
+      "char_count": 85,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.4 (3)",
+      "title": "(3)",
+      "full_text": "설계단계에서 시험시공말뚝을 이용한 시험이 곤란할 경우에는 시공초기에 설계확인 및 본시공 관리기준의 설\n정을 위하여 재하시험을 계획한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.4",
+      "char_count": 75,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.5",
+      "title": "말뚝재하시험",
+      "full_text": "말뚝재하시험",
+      "level": "item",
+      "parent_section_id": "4.1.5",
+      "char_count": 6,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (1)",
+      "title": "(1)",
+      "full_text": "말뚝재하시험으로는 압축재하시험, 인발재하시험, 횡방향재하시험 등이 있으며, 압축재하시험은 정재하시험\n을 원칙으로 하되 시험목적, 공사의 규모와 중요도, 실시수량, 현장여건 등 실시조건을 고려하여 동재하시험을 선\n택적으로 적용할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.5",
+      "char_count": 132,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.5.5 (2)",
+      "title": "(2)",
+      "full_text": "말뚝재하시험은 아래의 사항들을 고려하여 목적에 맞도록 계획한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.5",
+      "char_count": 35,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ①",
+      "title": "①",
+      "full_text": "관련시험규정",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 6,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ②",
+      "title": "②",
+      "full_text": "지지력",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ③",
+      "title": "③",
+      "full_text": "변위량",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ④",
+      "title": "④",
+      "full_text": "건전도",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 3,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ⑤",
+      "title": "⑤",
+      "full_text": "시공방법과 장비의 적합성",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 13,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ⑥",
+      "title": "⑥",
+      "full_text": "시간경과에 따른 말뚝지지력 변화",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 17,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ⑦",
+      "title": "⑦",
+      "full_text": "부주면마찰력",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 6,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ⑧",
+      "title": "⑧",
+      "full_text": "하중전이 특성",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 7,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ⑨",
+      "title": "⑨",
+      "full_text": "시험횟수와 방법",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ⑩",
+      "title": "⑩",
+      "full_text": "시험실시 시기",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 7,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (2) ⑪",
+      "title": "⑪",
+      "full_text": "시험 및 결과분석 요원의 신뢰도",
+      "level": "circle",
+      "parent_section_id": "4.1.5.5 (2)",
+      "char_count": 17,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.5 (3)",
+      "title": "(3)",
+      "full_text": "압축재하시험을 동재하시험방법으로 적용할 경우 시공장비의 성능 확인, 장비의 적합성 판정, 지반조건 확\n인, 말뚝의 건전도 판정, 지지력 확인 등을 목적으로 실시하여야 하며, 4.1.1.4(1) ① 및 ②를 고려하여 말뚝지지\n력의 시간경과효과 및 시험품질을 검증할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.5",
+      "char_count": 152,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.5.6",
+      "title": "특수한 조건에 있는 말뚝기초의 설계",
+      "full_text": "특수한 조건에 있는 말뚝기초의 설계",
+      "level": "item",
+      "parent_section_id": "4.1.5",
+      "char_count": 19,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1)",
+      "title": "(1)",
+      "full_text": "다음에 나타난 바와 같이 특수한 조건에 있는 말뚝기초를 설계할 때는 지반의 성질, 하중 조건, 말뚝기초 전체\n의 안전성 등에 대해 종합적으로 검토하여야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.6",
+      "char_count": 88,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.6 (1) ①",
+      "title": "①",
+      "full_text": "확대기초 근입부의 연직저항 또는 횡저항을 고려한 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 31,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ②",
+      "title": "②",
+      "full_text": "지반면 위에 돌출된 말뚝본체에 횡하중이 작용되는 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 31,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ③",
+      "title": "③",
+      "full_text": "동일한 확대기초에 길이가 현저히 다른 말뚝이 있는 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 32,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ④",
+      "title": "④",
+      "full_text": "비탈면 위에 설치되는 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 16,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ⑤",
+      "title": "⑤",
+      "full_text": "횡방향 변위량을 특별히 제한하지 않는 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 25,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ⑥",
+      "title": "⑥",
+      "full_text": "세굴을 고려하여야 하는 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 17,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ⑦",
+      "title": "⑦",
+      "full_text": "단일 현장타설말뚝 기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 12,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ⑧",
+      "title": "⑧",
+      "full_text": "단층파쇄대에 설치되는 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 16,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ⑨",
+      "title": "⑨",
+      "full_text": "연약지반이 매우 깊은 곳에 설치되는 말뚝기초",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 24,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.6 (1) ⑩",
+      "title": "⑩",
+      "full_text": "저진동 및 저소음 공법으로 설치되는 매입말뚝 기초\n4.1.5.7 말뚝과 확대기초의 결합부",
+      "level": "circle",
+      "parent_section_id": "4.1.5.6 (1)",
+      "char_count": 49,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.1.5.6 (1) ⑩ 다",
+      "title": "다",
+      "full_text": "(3) 압밀침하량의 계산에 있어서 깊이 증가에 따른 유효수직응력의 증가분 감소와 지반 압축성의 변화를 고려하\n기 위하여 전체 점성토층을 다수의 얇은 층으로 분할(일반적으로 1,500㎜~3,000㎜두께의 층으로 분할함)하며,\n전체 점성토층의 압밀침하량은 분할한 각 층에 대하여 산정한 압밀침하량을 모두 합한 것이",
+      "level": "subclause",
+      "parent_section_id": "4.1.5.6 (1) ⑩",
+      "char_count": 173,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.5.7",
+      "title": "말뚝과 확대기초의 결합부",
+      "full_text": "말뚝과 확대기초의 결합부",
+      "level": "item",
+      "parent_section_id": "4.1.5",
+      "char_count": 13,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.1.5.7 (1)",
+      "title": "(1)",
+      "full_text": "말뚝과 확대기초의 결합방식은 강결합과 힌지결합 등이 있으며, 구조물의 특성에 따라 각각 규정된 방법으로\n선정하되 결합부에 생기는 모든 응력들에 대해 안전하도록 설계하여야 한다.\n4.2. 케이슨기초",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.7",
+      "char_count": 109,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.1.5.7 (2)",
+      "title": "(2)",
+      "full_text": "케이슨기초는 상부구조물의 하중과 토압 및 수압뿐만 아니라 시공 중에 받게 되는 모든 하중조건과 유속에 대하\n여 안전하도록 설계한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.1.5.7",
+      "char_count": 73,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.2",
+      "title": "기성콘크리트말뚝",
+      "full_text": "기성콘크리트말뚝",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.1",
+      "title": "적용범위",
+      "full_text": "적용범위",
+      "level": "subsection",
+      "parent_section_id": "4.2",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.2",
+      "title": "지반의 허용지지력",
+      "full_text": "지반의 허용지지력\n\n4.2.2.1 케이슨 기초지반의 허용연직지지력",
+      "level": "subsection",
+      "parent_section_id": "4.2",
+      "char_count": 36,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.2.2.1",
+      "title": "케이슨 기초지반의 허용연직지지력",
+      "full_text": "케이슨 기초지반의 허용연직지지력",
+      "level": "item",
+      "parent_section_id": "4.2.2",
+      "char_count": 17,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.2.1 (1)",
+      "title": "(1)",
+      "full_text": "케이슨 기초지반의 허용연직지지력은 지반조사 및 시험결과를 이용하여 정역학적 공식에 의해 구하거나, 시\n추조사 결과와 평판재하시험 결과를 반영하고 기초 폭에 의한 크기효과도 고려하여 결정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.2.1",
+      "char_count": 106,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.2.2.2",
+      "title": "케이슨기초 저면 지반의 허용연직지지력",
+      "full_text": "케이슨기초 저면 지반의 허용연직지지력",
+      "level": "item",
+      "parent_section_id": "4.2.2",
+      "char_count": 20,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.2.2 (1)",
+      "title": "(1)",
+      "full_text": "케이슨기초 저면 지반의 허용연직지지력은 KDS 24 14 50 (4.5.2(4)) 의 관련 기준에 따른다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.2.2",
+      "char_count": 59,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.2.3",
+      "title": "케이슨기초 전면 지반의 허용수평지지력",
+      "full_text": "케이슨기초 전면 지반의 허용수평지지력",
+      "level": "item",
+      "parent_section_id": "4.2.2",
+      "char_count": 20,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.2.3 (1)",
+      "title": "(1)",
+      "full_text": "케이슨기초 전면 지반의 허용수평지지력은 KDS 24 14 50 (4.5.2(4)) 의 관련 기준에 따른다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.2.3",
+      "char_count": 59,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3",
+      "title": "지반반력 및 침하량",
+      "full_text": "지반반력 및 침하량\n\n4.2.3.1 일반사항",
+      "level": "subsection",
+      "parent_section_id": "4.2",
+      "char_count": 24,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.2.3.1",
+      "title": "일반사항",
+      "full_text": "일반사항",
+      "level": "item",
+      "parent_section_id": "4.2.3",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3.1 (1)",
+      "title": "(1)",
+      "full_text": "지반반력은 케이슨기초를 강체로 하여 산출한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.1",
+      "char_count": 25,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3.1 (2)",
+      "title": "(2)",
+      "full_text": "지반변위량의 계산은 지반조사나 토질시험의 결과를 검토하여 이루어져야 한다. 지반변위량의 계산 시 사질\n토의 경우는 탄성변위량을 구하고, 점성토의 경우는 탄성변위량과 압밀침하량을 구하여야 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.1",
+      "char_count": 107,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.2.3.2",
+      "title": "고려사항",
+      "full_text": "고려사항",
+      "level": "item",
+      "parent_section_id": "4.2.3",
+      "char_count": 4,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3.2 (1)",
+      "title": "(1)",
+      "full_text": "케이슨 기초지반의 연직지반반력은 케이슨을 통하여 지반에 전달되는 모든 연직하중을 케이슨의 저면적으로\n나눈 값으로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.2",
+      "char_count": 66,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.2.3.2 (2)",
+      "title": "(2)",
+      "full_text": "케이슨의 주면마찰력은 일반적으로 고려하지 않는다. 그러나 주면마찰력이 분명하게 발생할 것으로 판단될\n때는 그 영향을 고려한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.2",
+      "char_count": 70,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.2.3.2 (3)",
+      "title": "(3)",
+      "full_text": "연직하중에 의한 케이슨 상단의 총 침하량은 케이슨 본체의 탄성변위량과 케이슨 기초지반의 침하량을 합한\n값으로 한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.2",
+      "char_count": 64,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.2.3.3",
+      "title": "탄성변위량",
+      "full_text": "탄성변위량",
+      "level": "item",
+      "parent_section_id": "4.2.3",
+      "char_count": 5,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3.3 (1)",
+      "title": "(1)",
+      "full_text": "기초에 작용하는 하중에 의한 지반반력 및 탄성변위량은 지반탄성계수나 지반반력계수를 사용하여 산정한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.3",
+      "char_count": 56,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3.4",
+      "title": "압밀침하량",
+      "full_text": "압밀침하량",
+      "level": "item",
+      "parent_section_id": "4.2.3",
+      "char_count": 5,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3.4 (1)",
+      "title": "(1)",
+      "full_text": "압밀침하량은 기초 바닥면 아래에 압밀을 일으킬 수 있는 점성토층이 존재하는 경우에 산출한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.4",
+      "char_count": 51,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.2.3.4 (2)",
+      "title": "(2)",
+      "full_text": "압밀침하량은 기초에 작용하는 하중에 의한 지반 내의 유효수직응력의 증가분에 대해서 선행압밀응력의 크기\n를 고려하여 구한다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.4",
+      "char_count": 68,
+      "line_count": 2
+    },
+    {
+      "section_id": "4.2.3.4 (3)",
+      "title": "(3)",
+      "full_text": "압밀침하량의 계산에 있어서 깊이 증가에 따른 유효수직응력의 증가분 감소와 지반 압축성의 변화를 고려하\n기 위하여 전체 점성토층을 다수의 얇은 층으로 분할(일반적으로 1,500㎜~3,000㎜두께의 층으로 분할함)하며,\n전체 점성토층의 압밀침하량은 분할한 각 층에 대하여 산정한 압밀침하량을 모두 합한 것이다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.4",
+      "char_count": 171,
+      "line_count": 3
+    },
+    {
+      "section_id": "4.2.3.4 (4)",
+      "title": "(4)",
+      "full_text": "이외에 압밀침하량은 유한요소해석 등의 적절한 수치해석적 방법을 통해 산정할 수 있다.",
+      "level": "paragraph",
+      "parent_section_id": "4.2.3.4",
+      "char_count": 47,
+      "line_count": 1
+    },
+    {
+      "section_id": "4.3",
+      "title": "현장타설 콘크리트말뚝",
+      "full_text": "현장타설 콘크리트말뚝",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 11,
+      "line_count": 1
+    },
+    {
+      "section_id": "5.2",
+      "title": "말뚝간격과 말뚝배열",
+      "full_text": "말뚝간격과 말뚝배열",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "5.3",
+      "title": "말뚝기초의 반력",
+      "full_text": "말뚝기초의 반력",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 8,
+      "line_count": 1
+    },
+    {
+      "section_id": "5.4",
+      "title": "말뚝기초의 설계절차",
+      "full_text": "말뚝기초의 설계절차",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 10,
+      "line_count": 1
+    },
+    {
+      "section_id": "5.5",
+      "title": "말뚝재하시험",
+      "full_text": "말뚝재하시험",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 6,
+      "line_count": 1
+    },
+    {
+      "section_id": "5.6",
+      "title": "특수한 조건에 있는 말뚝기초의 설계",
+      "full_text": "특수한 조건에 있는 말뚝기초의 설계",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 19,
+      "line_count": 1
+    },
+    {
+      "section_id": "5.7",
+      "title": "말뚝과 확대기초의 결합부",
+      "full_text": "말뚝과 확대기초의 결합부",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 13,
+      "line_count": 1
+    },
+    {
+      "section_id": "8.5",
+      "title": "MPa 이하",
+      "full_text": "MPa 이하\n\n4.1.4.4 강말뚝",
+      "level": "chapter_section",
+      "parent_section_id": null,
+      "char_count": 19,
+      "line_count": 3
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "total_rules": 256,
+    "warnings": [
+      "Short without numbers: 1.1.2 (12 chars)",
+      "Short without numbers: 1.1.3 (15 chars)",
+      "Short without numbers: 1.1.4 (23 chars)",
+      "Short without numbers: 1.1.5 (24 chars)",
+      "Short without numbers: 1.1.6 (15 chars)",
+      "Short without numbers: 1.1.7 (10 chars)",
+      "Short without numbers: 1.1.8 (15 chars)",
+      "Too short: 1.1.9 (8 chars)",
+      "Too short: 1.2.2 (3 chars)",
+      "Too short: 1.2.3 (4 chars)",
+      "Short without numbers: 1.2.4 (12 chars)",
+      "Short without numbers: 1.2.5 (10 chars)",
+      "Short without numbers: 1.3.1 (14 chars)",
+      "Short without numbers: 1.3.2 (3) (42 chars)",
+      "Short without numbers: 1.4 (40 chars)",
+      "Too short: 1.4.2 (8 chars)",
+      "Short without numbers: 1.4.3 (11 chars)",
+      "Too short: 1.4.4 (3 chars)",
+      "Short without numbers: 1.5.2 (10 chars)",
+      "Too short: 1.5.3 (8 chars)",
+      "Short without numbers: 1.5.4 (10 chars)",
+      "Too short: 1.5.5 (6 chars)",
+      "Short without numbers: 1.5.6 (19 chars)",
+      "Short without numbers: 1.5.7 (13 chars)",
+      "Short without numbers: 1.6 (15 chars)",
+      "Short without numbers: 1.7 (10 chars)",
+      "Short without numbers: 1.8 (15 chars)",
+      "Too short: 1.9 (8 chars)",
+      "Too short: 2.1 (4 chars)",
+      "Short without numbers: 2.2.2 (20 chars)",
+      "Short without numbers: 2.2.3 (20 chars)",
+      "Too short: 2.3.2 (4 chars)",
+      "Too short: 2.3.3 (5 chars)",
+      "Too short: 2.3.4 (5 chars)",
+      "Short without numbers: 2.4 (12 chars)",
+      "Short without numbers: 2.5 (10 chars)",
+      "Too short: 3.3 (5 chars)",
+      "Too short: 3.4 (5 chars)",
+      "Too short: 4.1 (4 chars)",
+      "Short without numbers: 4.1.1.1 (21 chars)",
+      "Short without numbers: 4.1.1.1 (2) (37 chars)",
+      "Short without numbers: 4.1.1.2 (12 chars)",
+      "Too short: 4.1.1.2 (1) (3 chars)",
+      "Too short: 4.1.1.2 (2) (9 chars)",
+      "Short without numbers: 4.1.1.2 (3) (11 chars)",
+      "Short without numbers: 4.1.1.2 (3) ① 다 (49 chars)",
+      "Short without numbers: 4.1.1.2 (3) ② (49 chars)",
+      "Short without numbers: 4.1.1.2 (3) ② 다 (46 chars)",
+      "Short without numbers: 4.1.1.2 (3) ③ (46 chars)",
+      "Too short: 4.1.1.2 (4) (9 chars)",
+      "Short without numbers: 4.1.1.3 (15 chars)",
+      "Short without numbers: 4.1.1.3 (2) (40 chars)",
+      "Short without numbers: 4.1.1.3 (3) (27 chars)",
+      "Short without numbers: 4.1.1.4 (23 chars)",
+      "Short without numbers: 4.1.1.5 (24 chars)",
+      "Short without numbers: 4.1.1.5 (2) (46 chars)",
+      "Short without numbers: 4.1.1.6 (15 chars)",
+      "Short without numbers: 4.1.1.7 (10 chars)",
+      "Short without numbers: 4.1.1.7 (1) ① (40 chars)",
+      "Short without numbers: 4.1.1.7 (1) ② (38 chars)",
+      "Short without numbers: 4.1.1.7 (1) ③ (19 chars)",
+      "Short without numbers: 4.1.1.7 (1) ④ (21 chars)",
+      "Short without numbers: 4.1.1.7 (3) (41 chars)",
+      "Short without numbers: 4.1.1.7 (5) (37 chars)",
+      "Short without numbers: 4.1.1.8 (15 chars)",
+      "Short without numbers: 4.1.1.8 (2) (35 chars)",
+      "Short without numbers: 4.1.1.8 (4) (35 chars)",
+      "Too short: 4.1.1.9 (8 chars)",
+      "Short without numbers: 4.1.2.1 (11 chars)",
+      "Too short: 4.1.2.2 (3 chars)",
+      "Short without numbers: 4.1.2.2 (1) (35 chars)",
+      "Too short: 4.1.2.3 (4 chars)",
+      "Short without numbers: 4.1.2.3 (1) (38 chars)",
+      "Short without numbers: 4.1.2.3 (2) (39 chars)",
+      "Short without numbers: 4.1.2.3 (3) (43 chars)",
+      "Short without numbers: 4.1.2.4 (12 chars)",
+      "Short without numbers: 4.1.2.5 (10 chars)",
+      "Short without numbers: 4.1.3.1 (13 chars)",
+      "Short without numbers: 4.1.3.2 (15 chars)",
+      "Too short: 4.1.4.1 (4 chars)",
+      "Too short: 4.1.4.2 (8 chars)",
+      "Short without numbers: 4.1.4.3 (11 chars)",
+      "Short without numbers: 4.1.4.3 (1) (48 chars)",
+      "Too short: 4.1.4.4 (3 chars)",
+      "Short without numbers: 4.1.4.4 (2) (39 chars)",
+      "Too short: 4.1.5.1 (9 chars)",
+      "Short without numbers: 4.1.5.1 (1) (47 chars)",
+      "Short without numbers: 4.1.5.1 (2) (47 chars)",
+      "Short without numbers: 4.1.5.1 (3) (39 chars)",
+      "Short without numbers: 4.1.5.1 (4) (46 chars)",
+      "Short without numbers: 4.1.5.1 (5) (32 chars)",
+      "Short without numbers: 4.1.5.1 (6) (39 chars)",
+      "Short without numbers: 4.1.5.1 (7) (22 chars)",
+      "Short without numbers: 4.1.5.2 (10 chars)",
+      "Too short: 4.1.5.3 (8 chars)",
+      "Short without numbers: 4.1.5.4 (10 chars)",
+      "Short without numbers: 4.1.5.4 (1) (26 chars)",
+      "Too short: 4.1.5.4 (1) ① (4 chars)",
+      "Short without numbers: 4.1.5.4 (1) ② (16 chars)",
+      "Too short: 4.1.5.4 (1) ③ (8 chars)",
+      "Too short: 4.1.5.5 (6 chars)",
+      "Short without numbers: 4.1.5.5 (2) (35 chars)",
+      "Too short: 4.1.5.5 (2) ① (6 chars)",
+      "Too short: 4.1.5.5 (2) ② (3 chars)",
+      "Too short: 4.1.5.5 (2) ③ (3 chars)",
+      "Too short: 4.1.5.5 (2) ④ (3 chars)",
+      "Short without numbers: 4.1.5.5 (2) ⑤ (13 chars)",
+      "Short without numbers: 4.1.5.5 (2) ⑥ (17 chars)",
+      "Too short: 4.1.5.5 (2) ⑦ (6 chars)",
+      "Too short: 4.1.5.5 (2) ⑧ (7 chars)",
+      "Too short: 4.1.5.5 (2) ⑨ (8 chars)",
+      "Too short: 4.1.5.5 (2) ⑩ (7 chars)",
+      "Short without numbers: 4.1.5.5 (2) ⑪ (17 chars)",
+      "Short without numbers: 4.1.5.6 (19 chars)",
+      "Short without numbers: 4.1.5.6 (1) ① (31 chars)",
+      "Short without numbers: 4.1.5.6 (1) ② (31 chars)",
+      "Short without numbers: 4.1.5.6 (1) ③ (32 chars)",
+      "Short without numbers: 4.1.5.6 (1) ④ (16 chars)",
+      "Short without numbers: 4.1.5.6 (1) ⑤ (25 chars)",
+      "Short without numbers: 4.1.5.6 (1) ⑥ (17 chars)",
+      "Short without numbers: 4.1.5.6 (1) ⑦ (12 chars)",
+      "Short without numbers: 4.1.5.6 (1) ⑧ (16 chars)",
+      "Short without numbers: 4.1.5.6 (1) ⑨ (24 chars)",
+      "Short without numbers: 4.1.5.7 (13 chars)",
+      "Too short: 4.2 (8 chars)",
+      "Too short: 4.2.1 (4 chars)",
+      "Short without numbers: 4.2.2.1 (17 chars)",
+      "Short without numbers: 4.2.2.2 (20 chars)",
+      "Short without numbers: 4.2.2.3 (20 chars)",
+      "Too short: 4.2.3.1 (4 chars)",
+      "Short without numbers: 4.2.3.1 (1) (25 chars)",
+      "Too short: 4.2.3.2 (4 chars)",
+      "Too short: 4.2.3.3 (5 chars)",
+      "Too short: 4.2.3.4 (5 chars)",
+      "Short without numbers: 4.2.3.4 (4) (47 chars)",
+      "Short without numbers: 4.3 (11 chars)",
+      "Short without numbers: 5.2 (10 chars)",
+      "Too short: 5.3 (8 chars)",
+      "Short without numbers: 5.4 (10 chars)",
+      "Too short: 5.5 (6 chars)",
+      "Short without numbers: 5.6 (19 chars)",
+      "Short without numbers: 5.7 (13 chars)",
+      "Possible truncation: 1.1 (ends with '용지지력과 허용변위')",
+      "Possible truncation: 1.1.4 (ends with '허용압축지지력 결정')",
+      "Possible truncation: 1.1.5 (ends with '용압축지지력의 결정')",
+      "Possible truncation: 1.2 (ends with '뚝의 횡방향 지지력')",
+      "Possible truncation: 1.3 (ends with ' 축방향 스프링정수')",
+      "Possible truncation: 1.3.2 (ends with ' 지반설계 일반사항')",
+      "Possible truncation: 1.3.2 (4) (ends with '2. 조사 및 계획')",
+      "Possible truncation: 1.4 (ends with '지반의 최대 저항력')",
+      "Possible truncation: 1.5 (ends with ' 설계 시 고려사항')",
+      "Possible truncation: 2.2 (ends with '반의 허용연직지지력')",
+      "Possible truncation: 2.3 (ends with '2.3.1 일반사항')",
+      "Possible truncation: 3.2 (ends with ' 지반설계 일반사항')",
+      "Possible truncation: 4.1.1 (ends with '용지지력과 허용변위')",
+      "Possible truncation: 4.1.1.1 (ends with '용지지력과 허용변위')",
+      "Possible truncation: 4.1.1.2 (1) ① 다 (ends with '로 구분하여 고려한')",
+      "Possible truncation: 4.1.1.2 (1) ② 다 (ends with '용압축하중을 결정한')",
+      "Possible truncation: 4.1.1.2 (1) ③ 다 (ends with '를 고려하여 결정한')",
+      "Possible truncation: 4.1.1.2 (2) ① 다 (ends with '를 고려하여 결정한')",
+      "Possible truncation: 4.1.1.2 (2) ② 다 (ends with '용압축하중을 결정한')",
+      "Possible truncation: 4.1.1.2 (2) ③ 다 (ends with '를 고려하여 결정한')",
+      "Possible truncation: 4.1.1.2 (3) ① 다 (ends with '을 곱한 값으로 한')",
+      "Possible truncation: 4.1.1.2 (3) ② 다 (ends with '을 곱한 값으로 한')",
+      "Possible truncation: 4.1.1.2 (3) ③ 다 (ends with '용압축하중을 결정한')",
+      "Possible truncation: 4.1.1.2 (3) ④ 다 (ends with ' 실시하\n여 결정한')",
+      "Possible truncation: 4.1.1.2 (4) ① (ends with '방향 허용압축지지력')",
+      "Possible truncation: 4.1.1.2 (4) ① 다 (ends with '\n가하는 데 이용한')",
+      "Possible truncation: 4.1.1.3 (3) ① 다 (ends with '력을 계산할 수 있')",
+      "Possible truncation: 4.1.1.3 (3) ② 다 (ends with '력을 확인하여야 한')",
+      "Possible truncation: 4.1.1.3 (3) ③ 다 (ends with '을 고려하여 실시한')",
+      "Possible truncation: 4.1.1.4 (ends with '허용압축지지력 결정')",
+      "Possible truncation: 4.1.1.4 (1) ① 다 (ends with '절차를 거치도록 한')",
+      "Possible truncation: 4.1.1.4 (1) ② 다 (ends with '도록 설계하여야 한')",
+      "Possible truncation: 4.1.1.5 (ends with '용압축지지력의 결정')",
+      "Possible truncation: 4.1.1.7 (1) ① (ends with '반이 분포하는 경우')",
+      "Possible truncation: 4.1.1.7 (1) ② (ends with '쌓기가 실시된 경우')",
+      "Possible truncation: 4.1.1.7 (1) ④ (ends with '화가 예상되는 경우')",
+      "Possible truncation: 4.1.1.7 (1) ④ 다 (ends with '을 고려하여 결정한')",
+      "Possible truncation: 4.1.2 (ends with '뚝의 횡방향 지지력')",
+      "Possible truncation: 4.1.3 (ends with ' 축방향 스프링정수')",
+      "Possible truncation: 4.1.4 (ends with '1.4.1 나무말뚝')",
+      "Possible truncation: 4.1.4.3 (1) ① (ends with '강도의\n20% 이하')",
+      "Possible truncation: 4.1.4.3 (1) ② (ends with '.1.4.4 강말뚝')",
+      "Possible truncation: 4.1.4.3 (1) ② 다 (ends with '시하는 시험을 말한')",
+      "Possible truncation: 4.1.5 (ends with ' 설계 시 고려사항')",
+      "Possible truncation: 4.1.5.4 (1) ③ 다 (ends with '질을 검증할 수 있')",
+      "Possible truncation: 4.1.5.6 (1) ① (ends with '을 고려한 말뚝기초')",
+      "Possible truncation: 4.1.5.6 (1) ② (ends with ' 작용되는 말뚝기초')",
+      "Possible truncation: 4.1.5.6 (1) ③ (ends with '뚝이 있는 말뚝기초')",
+      "Possible truncation: 4.1.5.6 (1) ⑤ (ends with '하지 않는 말뚝기초')",
+      "Possible truncation: 4.1.5.6 (1) ⑨ (ends with ' 설치되는 말뚝기초')",
+      "Possible truncation: 4.1.5.6 (1) ⑩ (ends with ' 확대기초의 결합부')",
+      "Possible truncation: 4.1.5.6 (1) ⑩ 다 (ends with '을 모두 합한 것이')",
+      "Possible truncation: 4.1.5.7 (1) (ends with '4.2. 케이슨기초')",
+      "Possible truncation: 4.2.2 (ends with '반의 허용연직지지력')",
+      "Possible truncation: 4.2.3 (ends with '2.3.1 일반사항')"
+    ],
+    "errors": [],
+    "quality_score": 0.23046875,
+    "checks": {
+      "orphan_count": 0,
+      "length_issues": 142,
+      "mixing_issues": 0,
+      "truncation_issues": 55,
+      "duplicate_count": 0
+    }
+  },
+  "ground_truth_recall": {
+    "recall": 1.0,
+    "found": [
+      "4.1.1.1 (1)",
+      "4.1.1.1 (2)",
+      "4.1.1.8 (1)",
+      "4.1.4.1 (1)",
+      "4.1.4.2 (1)",
+      "4.1.4.2 (2)",
+      "4.1.4.3 (1) ①",
+      "4.1.4.3 (1) ②",
+      "4.1.5.2 (2)",
+      "4.2.3.2 (1)",
+      "4.2.3.2 (3)"
+    ],
+    "missing": [],
+    "total_gt": 11
+  }
+}

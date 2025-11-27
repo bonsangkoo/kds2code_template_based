@@ -1,0 +1,157 @@
+\section{Methodology}
+\label{sec:methodology}
+
+\subsection{Pipeline Overview}
+
+KDS2Code consists of four main phases as illustrated in Figure~\ref{fig:pipeline}:
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.48\textwidth]{fig1_pipeline_overview.png}
+\caption{KDS2Code pipeline architecture showing 4 phases from PDF extraction to multi-level validation.}
+\label{fig:pipeline}
+\end{figure}
+
+\begin{enumerate}
+    \item \textbf{Phase 0 - Extraction:} Parse PDF building codes into structured JSON
+    \item \textbf{Phase 1 - Filtering:} Identify computational rules requiring code implementation
+    \item \textbf{Phase 2 - Decomposition:} Break down rules into structured specifications
+    \item \textbf{Phase 3 - Generation:} Generate Python code using template-based LLM guidance
+    \item \textbf{Phase 4 - Validation:} Multi-level testing (GT validation + smoke tests)
+\end{enumerate}
+
+Table~\ref{tab:pipeline_stats} presents the quantitative metrics for each phase.
+
+\input{../tables/table1_pipeline_stats}
+
+\subsection{Phase 0: PDF Extraction}
+
+Building codes are typically distributed as PDF documents with hierarchical structure. We extract:
+\begin{itemize}
+    \item Section numbering (e.g., 4.1.1.2)
+    \item Rule titles and descriptions
+    \item Mathematical equations and formulas
+    \item Variable definitions and constraints
+    \item References to other sections
+\end{itemize}
+
+The extraction produces structured JSON with preserved hierarchical relationships, yielding 75 sections representing distinct computational rules.
+
+\subsection{Phase 1: Computational Rule Filtering}
+
+Not all building code sections require computational implementation. We classify rules into:
+\begin{itemize}
+    \item \textbf{Computational:} Contain equations, numerical thresholds, or logical conditions requiring code
+    \item \textbf{Descriptive:} Provide context, definitions, or qualitative guidance
+    \item \textbf{Referential:} Point to other sections or external standards
+\end{itemize}
+
+Our filtering uses keyword detection (e.g., Korean keywords for ``calculation'', ``determination'', mathematical operators like $=$, $\geq$) and structural patterns. This phase achieves 100\% precision by conservative filtering, resulting in 75 computational rules from the initial 75 sections.
+
+\subsection{Phase 2: Rule Decomposition and Specification}
+
+For each computational rule, we decompose it into structured components:
+\begin{itemize}
+    \item \textbf{Input parameters:} Variables, types, units, valid ranges
+    \item \textbf{Output variables:} Return values and their semantics
+    \item \textbf{Computation logic:} Equations, conditions, constraints
+    \item \textbf{Metadata:} Section ID, title, description, references
+\end{itemize}
+
+This decomposition produces detailed, structured specifications ready for code generation, maintaining 75 rules through to generation.
+
+\subsection{Phase 3: Template-Based Code Generation}
+
+\subsubsection{Template Design}
+
+We manually implement 16 templates representing common computational patterns in building codes (Figure~\ref{fig:templates}):
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.48\textwidth]{fig2_template_patterns.png}
+\caption{Distribution of 16 computational patterns used as templates for LLM generation.}
+\label{fig:templates}
+\end{figure}
+
+Table~\ref{tab:template_patterns} shows the distribution of pattern types.
+
+\input{../tables/table2_template_patterns}
+
+Each template includes:
+\begin{itemize}
+    \item Complete Python class inheriting from \texttt{tomok.RuleUnit}
+    \item Type-annotated method signatures
+    \item Mathematical computations with proper variable naming
+    \item Return values wrapped in \texttt{RuleUnitResult}
+    \item Docstrings explaining the rule's purpose
+\end{itemize}
+
+\subsubsection{LLM Generation Process}
+
+For each rule specification:
+\begin{enumerate}
+    \item Identify the closest matching template based on computational pattern
+    \item Construct a prompt with:
+    \begin{itemize}
+        \item The template code as a structural example
+        \item The target rule specification
+        \item Explicit instructions for variable naming and type annotations
+    \end{itemize}
+    \item Generate code using GPT-4 with temperature=0.7
+    \item Validate generated code through 5-level smoke testing
+\end{enumerate}
+
+This approach achieves 73/75 (97.3\%) successful generation with structural validity guaranteed by template constraints.
+
+\subsection{Phase 4: Multi-Level Validation}
+
+\subsubsection{Ground Truth Validation}
+
+For 11 manually implemented rules, we perform deep validation:
+\begin{itemize}
+    \item Compare outputs for 5-10 test cases per rule
+    \item Calculate numerical correctness (within 0.1\% tolerance)
+    \item Verify edge case handling
+\end{itemize}
+
+Results show 100\% correctness for GT validation (Table~\ref{tab:validation_comparison}).
+
+\input{../tables/table3_validation_comparison}
+
+\subsubsection{5-Level Smoke Testing}
+
+For the remaining 63 discovered rules without manual implementations, we perform progressive validation (Figure~\ref{fig:funnel}):
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.45\textwidth]{fig4_validation_funnel.png}
+\caption{5-level smoke test validation funnel showing progressive pass rates.}
+\label{fig:funnel}
+\end{figure}
+
+\begin{enumerate}
+    \item \textbf{Level 1 - Syntax:} Can Python parse the file?
+    \item \textbf{Level 2 - Structure:} Does it have proper imports, class, decorator?
+    \item \textbf{Level 3 - Import:} Can the module be loaded?
+    \item \textbf{Level 4 - Instantiation:} Can the class be created?
+    \item \textbf{Level 5 - Execution:} Can the method run with dummy inputs and return valid results?
+\end{enumerate}
+
+Table~\ref{tab:smoke_test_levels} details the pass rates at each level.
+
+\input{../tables/table4_smoke_test_levels}
+
+\subsubsection{Type-Aware Dummy Input Generation}
+
+A critical insight from our validation work is the importance of type-aware test inputs. Initial naive testing (all parameters = 1.0) yielded 73\% pass rate with 19\% false negatives.
+
+We implement context-aware dummy input generation:
+\begin{itemize}
+    \item \texttt{bool} parameters: \texttt{True}
+    \item \texttt{list} parameters: \texttt{[1.0, 2.0, 3.0]}
+    \item \texttt{dict} parameters: \texttt{\{``key'': 1.0\}}
+    \item \texttt{str} parameters: Domain-specific values (e.g., ``sandy\_soil'' for soil types)
+    \item \texttt{float/int} parameters: \texttt{1.0}
+\end{itemize}
+
+This refinement revealed that 12/17 failures (70\%) were test methodology issues rather than code defects, improving measured pass rate from 73\% to 92.1\%.

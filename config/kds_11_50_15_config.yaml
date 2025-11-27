@@ -1,0 +1,156 @@
+# KDS 11 50 15 Configuration
+# Document: 깊은기초 설계기준 (Deep Foundation Design Standard)
+
+document:
+  code: "KDS 11 50 15"
+  title: "깊은기초 설계기준"
+  title_en: "Deep Foundation Design Standard"
+  pdf_path: "../전체 취합본/KDS_Ruleunit_취합본_250912/KDS 11 50 15/KDS 11 50 15_extracted.pdf"
+
+  # Document characteristics
+  characteristics:
+    has_formulas: false
+    has_tables: false
+    has_figures: false
+    is_text_based: true
+    is_pre_cleaned: true  # No TOC, headers, footers
+
+  # Hierarchical structure
+  hierarchy:
+    levels:
+      - "1.1"          # Chapter.section (e.g., 1.1 목적)
+      - "1.1.1"        # Chapter.section.subsection
+      - "4.1.1.1"      # Chapter.section.subsection.item
+      - "(1)"          # Paragraph marker
+      - "①"            # Circle number (Korean)
+      - "가"            # Korean letter subclause
+
+    patterns:
+      chapter_section: '\d+\.\d+'                      # 1.1, 1.2, 4.1 (removed ^ anchor)
+      subsection: '\d+\.\d+\.\d+'                      # 1.1.1, 4.1.1 (removed ^ anchor)
+      item: '\d+\.\d+\.\d+\.\d+'                       # 4.1.1.1 (removed ^ anchor)
+      paragraph: '\(\d+\)'                             # (1), (2), (3)
+      circle: '[①-⑳]'                                 # ①, ②, ③
+      subclause: '[가-힣]\.'                           # 가., 나., 다.
+
+# Ground Truth Manual Rules
+ground_truth:
+  manual_rules_count: 11  # Based on actual notebooks in KDS_11_50_15_manual_notebooks/
+  manual_notebooks_dir: "ground_truth/KDS_11_50_15_manual_notebooks"  # SOURCE OF TRUTH
+  manual_rules_file: "ground_truth/KDS_11_50_15_manual_11_rules.json"
+  # NOTE: manual_implementations_dir was deleted - notebooks are the only source of truth
+
+  # Expected sections (based on actual notebook files)
+  expected_section_ids:
+    - "4.1.1.1 (1)"    # KDS115015_04010101_01.ipynb
+    - "4.1.1.1 (2)"    # KDS115015_04010101_02.ipynb
+    - "4.1.1.8 (1)"    # KDS115015_04010108_01.ipynb
+    - "4.1.4.1 (1)"    # KDS115015_04010401_01.ipynb
+    - "4.1.4.2 (1)"    # KDS115015_04010402_01.ipynb
+    - "4.1.4.2 (2)"    # KDS115015_04010402_02.ipynb
+    - "4.1.4.3 (1) ①"  # KDS115015_04010403_01_01.ipynb - VERIFIED
+    - "4.1.4.3 (1) ②"  # KDS115015_04010403_01_02.ipynb - VERIFIED
+    - "4.1.5.2 (2)"    # KDS115015_04010502_02.ipynb
+    - "4.2.3.2 (1)"    # KDS115015_04020302_01.ipynb
+    - "4.2.3.2 (3)"    # KDS115015_04020302_03.ipynb
+
+# Phase 0: Extraction
+extraction:
+  method: "conventional"  # NOT Vision API
+  library: "pdfplumber"   # or "PyPDF2"
+
+  # Quality validation thresholds
+  validation:
+    min_text_length: 10    # Reduced from 50 (template_based lesson)
+    max_text_length: 3000
+    allow_short_if_has_numbers: true  # Allow 10-50 chars if contains numbers/units
+    check_orphans: true
+    check_content_mixing: true
+    check_boundary_bleeding: true
+
+  # Page contamination patterns to remove
+  page_patterns:
+    - '\[?Page\s*\d+\]?'
+    - '\[?페이지\s*\d+\]?'
+    - '\[\s*Page\s*\d+\s*\]'
+
+# Phase 1: Filtering
+filtering:
+  stage1:
+    name: "Python Regex Filter"
+    min_length_with_indicators: 10   # Allow short rules with numbers/units
+    min_length_without_indicators: 50
+
+  stage2:
+    name: "LLM Classification"
+    model: "gpt-4"
+    batch_size: 10
+
+  # NO ground truth whitelisting
+  ground_truth_whitelisting: false
+
+# Phase 2: Aggregation
+aggregation:
+  enable_fine_grained_breakdown: true
+  enable_universal_aggregation: true
+  validate_reversibility: true
+
+  # Breakdown strategy
+  breakdown:
+    levels:
+      - paragraph: '\(\d+\)'        # Extract (1), (2), (3)
+      - circle: '[①-⑳]'            # Extract ①, ②, ③
+      - subclause: '[가-힣]\.'      # Extract 가., 나., 다.
+
+  # Aggregation strategy
+  grouping_criteria:
+    - "parent_section"        # Group by same parent (e.g., all under 4.1.1.1)
+    - "computational_topic"   # Group related calculations
+    - "template_type"         # Group same template types
+
+# Phase 3: Templates
+templates:
+  # Relevant templates for KDS 11 50 15 (subset of 16 total)
+  enabled_templates:
+    - "threshold_check"          # "shall not exceed X"
+    - "min_max_constraint"       # "minimum/maximum value"
+    - "conditional_logic"        # "if/when/where conditions"
+    - "safety_factor"            # "factor of safety"
+    - "ratio_calculation"        # "ratio of X to Y"
+
+  # Template matching
+  matching:
+    method: "pattern_detection"
+    fallback_template: "generic"
+
+# Phase 4: Code Validation
+validation:
+  enable_code_validation: true
+  enable_test_generation: true
+
+  # Test case generation
+  test_generation:
+    method: "boundary_value_analysis"
+    cases_per_threshold: 3   # threshold-ε, threshold, threshold+ε
+
+  # Correctness threshold
+  required_correctness: 1.0   # 100% correctness required
+
+# Success Metrics (Paper Targets)
+metrics:
+  extraction_quality_target: 0.95      # >95%
+  gt_recall_target: 1.0                # 100% (11/11)
+  code_correctness_target: 1.0         # 100%
+  reversibility_target: 1.0            # 100%
+  discovered_rules_target: 11          # >11 (find new rules)
+
+# Output Paths
+output:
+  extraction: "results/extraction/kds_11_50_15_extracted.json"
+  filtering: "results/filtering/kds_11_50_15_filtered.json"
+  aggregation: "results/aggregation/kds_11_50_15_aggregated.json"
+  templates: "results/templates/kds_11_50_15_generated_code.json"
+  validation: "results/validation/kds_11_50_15_validation_report.json"
+
+  # Final comparison report
+  comparison_report: "results/automated_vs_manual_comparison.json"

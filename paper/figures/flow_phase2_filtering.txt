@@ -1,0 +1,62 @@
+═══════════════════════════════════════════════════════════════════
+         PHASE 2: COMPUTATIONAL RULE FILTERING (TWO-STAGE)
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│ INPUT: All extracted sections from Phase 1 (256 sections)     │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STAGE 1: REGEX-BASED CANDIDATE IDENTIFICATION                 │
+│                                                                 │
+│ Apply 8 computational regex patterns (Table 3):                │
+│                                                                 │
+│ Positive Indicators (keep if matches):                         │
+│ • Pattern 1: Math operators (±, ×, ÷, ≥, ≤, =)                 │
+│ • Pattern 2: Calculation verbs (산정, 계산, 적용)               │
+│ • Pattern 3: Arithmetic phrases (합, 차, 곱, 나누기)            │
+│ • Pattern 4: Value operations (더하다, 빼다)                    │
+│ • Pattern 5: Thresholds (이상, 이하, 초과, 미만)                │
+│ • Pattern 6: Comparisons (크다, 작다, 같다)                     │
+│                                                                 │
+│ Negative Indicators (reject if matches):                       │
+│ • Pattern 7: Scope statements (적용범위, 일반사항)              │
+│ • Pattern 8: External references (참조, 따른다)                 │
+│                                                                 │
+│ Strategy: Prioritize RECALL (catch all GT rules)               │
+│ Output: 79 computational candidates (30.9% of 256 sections)    │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STAGE 2: LLM-BASED VALIDATION                                  │
+│                                                                 │
+│ Few-shot classification with GPT-4o:                           │
+│                                                                 │
+│ Prompt Components:                                             │
+│ • 10 positive examples (from 16 expert templates)             │
+│ • 5 negative examples (synthetic non-computational)            │
+│ • Target section text (Korean)                                │
+│                                                                 │
+│ LLM Analysis:                                                  │
+│ • Classification: COMPUTATIONAL vs NON-COMPUTATIONAL           │
+│ • Confidence score: 0.0-1.0                                    │
+│ • Red flag detection: External deps, undefined relationships  │
+│                                                                 │
+│ Validation Criteria:                                           │
+│ • Extractable parameters                                       │
+│ • Explicit formulas or operations                             │
+│ • Clear computational requirements                             │
+│                                                                 │
+│ Strategy: Eliminate FALSE POSITIVES from regex candidates      │
+│ Output: 36 validated computational sections                    │
+│         • 11 ground truth rules (100% recall)                  │
+│         • 25 discovered rules (2.3× expansion)                 │
+│         • 43 false positives eliminated (54.4% FP rate)        │
+└─────────────────────────────────────────────────────────────────┘
+                              ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ OUTPUT: High-Precision Computational Sections                  │
+│ • All 11 GT rules recovered (100% recall)                      │
+│ • 25 additional computational rules discovered                 │
+│ • Ready for atomic deduplication (Phase 3)                     │
+└─────────────────────────────────────────────────────────────────┘

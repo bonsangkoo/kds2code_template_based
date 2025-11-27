@@ -1,0 +1,31 @@
+\section{Introduction}
+
+% Motivation
+Building codes and standards form the foundation of safe and compliant construction practices worldwide. However, translating these textual regulations into executable computational checks remains a manual, error-prone, and time-consuming process. The Korean Design Standard (KDS) for building codes contains hundreds of computational rules that structural engineers must implement to verify compliance. Manual implementation requires deep domain expertise, is vulnerable to transcription errors, and becomes outdated as standards evolve.
+
+% Problem Statement
+Recent advances in large language models (LLMs) have demonstrated promising capabilities in code generation tasks. However, directly applying LLMs to domain-specific code generation faces several challenges:
+\begin{itemize}
+    \item \textbf{Structural consistency:} Generated code must conform to specific architectural patterns and interfaces
+    \item \textbf{Functional correctness:} Code must accurately implement complex mathematical and logical specifications
+    \item \textbf{Validation methodology:} Distinguishing true code errors from test infrastructure limitations
+    \item \textbf{Template generalization:} Learning reusable patterns from limited manual examples
+\end{itemize}
+
+% Our Approach
+We present KDS2Code, an end-to-end pipeline that automatically extracts computational rules from PDF building codes and generates executable Python implementations using template-based LLM guidance. Our key insight is that a small set of carefully designed templates (16 patterns) can effectively constrain LLM generation to produce both structurally valid and functionally correct code.
+
+% Contributions
+Our main contributions are:
+\begin{enumerate}
+    \item \textbf{Automated pipeline:} A 4-phase pipeline achieving 96\% code generation success from PDF to executable Python (Section~\ref{sec:methodology})
+    \item \textbf{Template-based generation:} Demonstration that 16 manually crafted templates can guide LLM generation across 75 diverse building code rules (Section~\ref{sec:experiments})
+    \item \textbf{5-level validation framework:} A novel validation methodology distinguishing structural validity (100\%) from functional correctness (92.1\%), revealing the 7.9\% quality gap (Section~\ref{sec:results})
+    \item \textbf{Error taxonomy:} Systematic analysis showing that 70\% of apparent failures stem from validation methodology rather than code quality (Section~\ref{sec:discussion})
+\end{enumerate}
+
+% Results Preview
+Our experiments on 75 KDS building code rules demonstrate 92.1\% end-to-end correctness with 100\% structural validity. We show that type-aware validation infrastructure is critical for accurate assessment, revealing that 19\% of initial failures were false negatives from improper test inputs rather than code defects.
+
+% Paper Organization
+The remainder of this paper is organized as follows: Section~\ref{sec:related} reviews related work in code generation and compliance automation. Section~\ref{sec:methodology} details our 4-phase pipeline architecture. Section~\ref{sec:experiments} describes our experimental setup and validation methodology. Section~\ref{sec:results} presents quantitative results across all pipeline phases. Section~\ref{sec:discussion} analyzes error patterns and discusses implications. Section~\ref{sec:conclusion} concludes with future directions.

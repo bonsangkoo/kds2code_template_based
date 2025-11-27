@@ -1,0 +1,17 @@
+\begin{table}[h]
+\centering
+\caption{KDS2Code Pipeline Statistics}
+\label{tab:pipeline_stats}
+\begin{tabular}{llrrr}
+\toprule
+\textbf{Phase} & \textbf{Description} & \textbf{Input} & \textbf{Output} & \textbf{Success} \\
+\midrule
+0 & Extraction & PDF & 75 sections & 100\% \\
+1 & Filtering & 75 rules & 75 rules & 100\% \\
+2 & Decomposition & 75 rules & 75 specs & 100\% \\
+3 & Code Generation & 75 rules & 72 valid & 96.0\% \\
+4a & GT Validation & 11 rules & 11 passed & 100\% \\
+4b & Smoke Tests & 63 files & 58 passed & 92.1\% \\
+\bottomrule
+\end{tabular}
+\end{table}

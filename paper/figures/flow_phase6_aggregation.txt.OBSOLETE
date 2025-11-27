@@ -1,0 +1,62 @@
+═══════════════════════════════════════════════════════════════════
+        PHASE 6: POST-VALIDATION SEMANTIC AGGREGATION
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│ INPUT: Validated atomic implementations from Phase 5           │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 1: Candidate Selection                                    │
+│                                                                 │
+│ Identify potential composite workflows:                        │
+│ • Parent-child groups (2+ circle children)                     │
+│ • Cross-section references                                     │
+│ • Korean semantic patterns ("각각 산정한 다음")                 │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 2: LLM Semantic Analysis                                  │
+│                                                                 │
+│ For each candidate group:                                      │
+│ • Analyze Korean text for workflow relationships               │
+│ • Classify: COMPOSITE vs INDEPENDENT                           │
+│ • Detect linguistic evidence:                                  │
+│   - Composite: "이 두 값" (these values), sequential refs      │
+│   - Independent: "경우에는" (in case of), alternatives         │
+│                                                                 │
+│ Only HIGH confidence detections proceed                        │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 3: Code Stitching Algorithm                               │
+│                                                                 │
+│ Substep 3.1: Read validated atomic code                        │
+│ Substep 3.2: AST parsing & method extraction                   │
+│ Substep 3.3: Dependency analysis                               │
+│ Substep 3.4: Topological sorting                               │
+│ Substep 3.5: Composite class generation                        │
+│                                                                 │
+│ Generate unified class with:                                   │
+│ • Extracted methods in dependency order                        │
+│ • Single wrapper method orchestrating workflow                 │
+│ • Preserved type annotations                                   │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 4: Validation                                             │
+│                                                                 │
+│ Apply same 5-level smoke testing to composites:               │
+│ • Syntax, Structure, Import, Instantiation, Execution          │
+│                                                                 │
+│ Conservative approach:                                         │
+│ • Only deploy if validation passes                             │
+│ • Keep atomic implementations as fallback                      │
+└─────────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────────┐
+│ OUTPUT: Optimized Codebase                                     │
+│ • Atomic implementations (standalone rules)                    │
+│ • Composite implementations (multi-rule workflows)             │
+│ • Reduced file count, preserved correctness                    │
+└─────────────────────────────────────────────────────────────────┘

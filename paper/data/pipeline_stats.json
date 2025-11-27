@@ -1,0 +1,54 @@
+{
+  "phase_1_extraction": {
+    "input_pages": 200,
+    "total_sections": 256,
+    "description": "PDF extraction to structured JSON with hierarchical relationships"
+  },
+  "phase_2_filtering": {
+    "input_sections": 256,
+    "stage1_regex_candidates": 79,
+    "stage2_llm_validated": 36,
+    "gt_rules_found": 11,
+    "discovered_rules": 25,
+    "false_positives_eliminated": 43,
+    "false_positive_rate": 0.544,
+    "description": "Two-stage computational filtering (regex → LLM validation)"
+  },
+  "phase_3_deduplication": {
+    "input_rules": 36,
+    "output_atomic_rules": 36,
+    "parent_duplicates_removed": 0,
+    "description": "Atomic rule deduplication to ensure non-overlapping rules"
+  },
+  "phase_4_generation": {
+    "total_rules": 36,
+    "generated_successfully": 36,
+    "gt_total": 11,
+    "gt_generated": 11,
+    "discovered_total": 25,
+    "discovered_generated": 25,
+    "success_rate": 1.0,
+    "structural_validity": 1.0,
+    "description": "Template-based code generation with 16 expert templates"
+  },
+  "phase_5_validation": {
+    "total_rules": 36,
+    "total_validated": 32,
+    "overall_functional_correctness": 0.889,
+    "gt_validation": {
+      "total": 11,
+      "passed": 8,
+      "failed": 3,
+      "pass_rate": 0.727,
+      "interpretation_differences": 3
+    },
+    "discovered_validation": {
+      "total": 25,
+      "passed": 24,
+      "failed": 1,
+      "pass_rate": 0.96,
+      "validator_false_negatives": 1
+    },
+    "description": "Dual validation: GT functional testing + 5-level smoke testing"
+  }
+}
